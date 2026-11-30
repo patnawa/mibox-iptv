@@ -1,0 +1,86 @@
+# Mi Box S — IPTV / YouTube ad-free setup (work record)
+
+Recorded 2026-11-30. Device worked on: Xiaomi Mi Box S (MIBOX4), Android 9 / SDK 28,
+armeabi-v7a (32-bit), 2 GB RAM, serial 18762280122283, USB-ADB + 10.8.0.156:5555.
+
+## Goal
+Ad-free, fast Android TV box: SmartTube replaces stock YouTube, Google ad packages
+disabled, and a curated IPTV playlist (world news HD, beIN Sports, Thai free TV,
+Thai premium channels) with a working guide.
+
+## What is in this folder
+- `final5.m3u` — 200-channel curated playlist (groups: Premium Movies, Documentaries,
+  Movies & General, Premier League / UK Sport, LaLiga / Football, beIN Sports,
+  World News HD, Thai Premium, Thai Free TV, UK Live TV, News & Sport).
+- `epg.xml` — trimmed guide, 1.56 MB, 34 matched tvg-ids, 1960 programmes.
+- `repo/` — git clone of the public host, remote origin
+  https://github.com/patnawa/mibox-iptv.git (branch main).
+
+## Public URLs (what the box actually uses)
+- https://raw.githubusercontent.com/patnawa/mibox-iptv/main/final5.m3u
+- https://raw.githubusercontent.com/patnawa/mibox-iptv/main/epg.xml
+The playlist header carries `x-tvg-url` pointing at the raw epg.xml, so the guide is
+picked up automatically by players that read the header.
+
+## Apps on the box
+- SmartTube 32.80 (armeabi-v7a) — YouTube without ads. Stock YouTube disabled; only
+  one YouTube client should be default.
+- Kodi 21.3 + IPTV Simple Client 21.11.0 — primary player. Open source, no premium
+  gates, buffer control available.
+- Televizo (com.ottplay.ottplay) — fast free fallback, no premium needed for playback.
+- TiviMate (ar.tvplayer.tv) — best guide, but buffer/decoder/second-EPG-source and the
+  Playlist URL field are premium-locked.
+
+## Playlist / EPG workflow
+1. Edit `final5.m3u` or `epg.xml` here (keep the repo copies in sync).
+2. Copy both into `repo/`, then:
+   `cd repo && git add -A && git commit -m "update" && git push`
+3. Kodi and Televizo pick changes up on their next refresh.
+
+No PC server is needed anymore. The old `python3 -m http.server 8080` serving
+10.8.0.187:8080 was used earlier and was stopped after the GitHub move.
+
+## Kodi configuration that was applied
+- `userdata/addon_data/pvr.iptvsimple/instance-settings-1.xml` — m3uUrl + epgUrl set to
+  the GitHub raw URLs, m3uCache on.
+- `userdata/advancedsettings.xml` — legacy cache block (512 MB memorysize, readfactor 20,
+  buffermode 1, curlretries 5, curlclienttimeout 25). Kodi 21 logs this as loaded but
+  supersedes it with GUI cache values.
+
+## Open TODO
+- Set the real cache numbers in Kodi: Settings level → Expert, then
+  Settings → Services → Caching → memory size ~512 MB, read factor 20.
+  The XML block alone does not take effect in Kodi 21.
+
+## Known gaps
+- Thai channels have no EPG (no public Thai guide); EPG-matched UK/US rows do show
+  titles. Thai Premium rows read "EPG not available".
+- Some Thai premium streams are source-side SD (True4U, MONO 29 only offer 576p on
+  that CDN). Sharper/higher-bitrate variants and official broadcaster CDNs
+  (Channel 5, MCOT, CH7, NBT, Thai PBS) were substituted where they exist — the
+  remaining blur is upstream, not the box.
+- TiviMate is stuck on the old `http://10.8.0.187:8080/final5.m3u` URL because the
+  free tier locks the URL field. Playback still works (streams go to CDNs directly and
+  TiviMate holds a cached list) but it will not refresh. Fix: delete and re-add the
+  playlist once premium is active, or just use Kodi/Televizo.
+- Box is armeabi-v7a: arm64-only APKs are useless on it.
+
+## Useful box commands
+- Connect: `adb connect 10.8.0.156:5555` (or USB, serial above); always pass `-s <serial>`
+  when more than one device is attached.
+- Kodi PVR refresh: force-stop `org.xbmc.kodi` and relaunch.
+- Kodi log: `/sdcard/Android/data/org.xbmc.kodi/files/.kodi/temp/kodi.log`
+- Kodi cached playlist/EPG copy: `.../addon_data/pvr.iptvsimple/iptv.m3u.cache-1` and
+  `xmltv.xml.cache-1`.
+- Verify a stream is really playing: `adb shell dumpsys audio | grep "new player piid"`.
+
+## Verification done
+- Kodi: log lines `Loaded 200 channels`, `Loaded '34' EPG channels`; Thai Premium and
+  beIN Sports playback confirmed via audio-player entries.
+- Televizo: playlist reloaded to 200 channels from the raw URL; Amarin TV played.
+- GitHub: both raw URLs return HTTP 200 with the PC server stopped.
+
+## Note on sources
+Streams are public/free-to-air HLS endpoints gathered from iptv-org indexes, broadcaster
+CDNs and public EPG projects. They rot over time — expect to re-probe and replace dead
+ones.
