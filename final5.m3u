@@ -1,0 +1,401 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/patnawa/mibox-iptv/main/epg.xml"
+#EXTINF:-1 tvg-name="Cinemax 2 HD (CZ)" group-title="Premium Movies",Cinemax 2 HD (CZ)
+http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax Asia" group-title="Premium Movies",Cinemax Asia
+http://antm.dynu.net:14285/rtp/232.84.1.20:8094
+#EXTINF:-1 tvg-id="I520.59961.schedulesdirect.org" tvg-name="Cinemax Classics HD" group-title="Premium Movies",Cinemax Classics HD
+http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+#EXTINF:-1 tvg-name="Cinemax HD (CZ)" group-title="Premium Movies",Cinemax HD (CZ)
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-id="I517.59373.schedulesdirect.org" tvg-name="Cinemax Hits HD" group-title="Premium Movies",Cinemax Hits HD
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 tvg-name="HBO 2 HD (CZ)" group-title="Premium Movies",HBO 2 HD (CZ)
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO 3 HD (CZ)" group-title="Premium Movies",HBO 3 HD (CZ)
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="HBO Asia" group-title="Premium Movies",HBO Asia
+http://103.148.210.190:8000/play/a0s8/index.m3u8
+#EXTINF:-1 tvg-name="HBO HD (CZ)" group-title="Premium Movies",HBO HD (CZ)
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 tvg-name="Khushboo Bangla HD" group-title="Premium Movies",Khushboo Bangla HD
+https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
+#EXTINF:-1 tvg-id="I244.11097.schedulesdirect.org" tvg-name="SYFY HD" group-title="Premium Movies",SYFY HD
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
+#EXTINF:-1 tvg-id="I528.57569.schedulesdirect.org" tvg-name="Starz Comedy HD" group-title="Premium Movies",Starz Comedy HD
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-name="Starz Kids & Family HD" group-title="Premium Movies",Starz Kids & Family HD
+http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+#EXTINF:-1 tvg-name="Warner Channel Colombia HD" group-title="Premium Movies",Warner Channel Colombia HD
+http://38.134.250.110:8000/play/a029/index.m3u8
+#EXTINF:-1 tvg-name="Warner Channel HD" group-title="Premium Movies",Warner Channel HD
+http://38.134.250.110:8000/play/a029/index.m3u8
+#EXTINF:-1 tvg-name="Warner TV HD" group-title="Premium Movies",Warner TV HD
+http://88.212.15.50/live/warner_tv/index.m3u8
+#EXTINF:-1 tvg-id="I62.20707.schedulesdirect.org" tvg-name="Animal Planet HD" group-title="Documentaries",Animal Planet HD
+http://213.91.179.28:8000/play/a05r
+#EXTINF:-1 tvg-name="Asharq Discovery HD" group-title="Documentaries",Asharq Discovery HD
+https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8
+#EXTINF:-1 tvg-name="Astroscience" group-title="Documentaries",Astroscience
+https://yuppnimrestreammum.akamaized.net/181224/smil:astrotech.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
+#EXTINF:-1 tvg-name="Autentic History" group-title="Documentaries",Autentic History
+https://9e754fa707344ccca6d84955c8fcaf36.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AutenticHistory/playlist.m3u8
+#EXTINF:-1 tvg-id="I286.16617.schedulesdirect.org" tvg-name="Destination America" group-title="Documentaries",Destination America
+http://23.237.104.106:8080/USA_DESTINATION_AMERICA/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel HD (BG)" group-title="Documentaries",Discovery Channel HD (BG)
+http://213.91.179.28:8000/play/a044
+#EXTINF:-1 tvg-name="Discovery Channel Middle East & Africa HD" group-title="Documentaries",Discovery Channel Middle East & Africa HD
+http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Channel Southeast Asia" group-title="Documentaries",Discovery Channel Southeast Asia
+http://antm.dynu.net:14285/rtp/232.84.1.47:8262
+#EXTINF:-1 tvg-id="I294.16618.schedulesdirect.org" tvg-name="Discovery Family" group-title="Documentaries",Discovery Family
+https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
+#EXTINF:-1 tvg-id="I434.24284.schedulesdirect.org" tvg-name="Discovery Turbo HD" group-title="Documentaries",Discovery Turbo HD
+http://41.205.93.154/ESPNNEWS/index.m3u8
+#EXTINF:-1 tvg-name="Discovery World HD" group-title="Documentaries",Discovery World HD
+http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
+#EXTINF:-1 tvg-name="Genesis Science Network HD" group-title="Documentaries",Genesis Science Network HD
+https://2-fss-1.streamhoster.com/pl_122/amlst:206018-2645902/playlist.m3u8
+#EXTINF:-1 tvg-name="History & Warfare Now" group-title="Documentaries",History & Warfare Now
+https://d1nzda2a2b3swt.cloudfront.net/History_Warfare_Now.m3u8
+#EXTINF:-1 tvg-name="History (LatAm)" group-title="Documentaries",History (LatAm)
+http://15.204.246.24:8080/HistoryHD/index.m3u8
+#EXTINF:-1 tvg-name="History Asia" group-title="Documentaries",History Asia
+https://freem3u.xyz/api/live/play.m3u8?vid=9856
+#EXTINF:-1 tvg-name="History Channel: Ax Men" group-title="Documentaries",History Channel: Ax Men
+https://8d46229f.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQXhNZW5fSExT/playlist.m3u8
+#EXTINF:-1 tvg-name="History Channel: Deal Zone" group-title="Documentaries",History Channel: Deal Zone
+https://acae5ac4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fRGVhbFpvbmVfSExT/playlist.m3u8
+#EXTINF:-1 tvg-name="History Channel: Modern Marvels" group-title="Documentaries",History Channel: Modern Marvels
+https://afa672a3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fTW9kZXJuTWFydmVsc19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-name="History Channel: Torque" group-title="Documentaries",History Channel: Torque
+https://c9c2f259.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fVG9ycXVlX0hMUw/playlist.m3u8
+#EXTINF:-1 tvg-name="History HD (BG)" group-title="Documentaries",History HD (BG)
+http://213.91.179.28:8000/play/a0c1
+#EXTINF:-1 tvg-id="I561.121657.schedulesdirect.org" tvg-name="History Hit" group-title="Documentaries",History Hit
+https://timeline-samsung-uk.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="History2 HD" group-title="Documentaries",History2 HD
+http://88.212.15.50/live/test_h2/playlist.m3u8
+#EXTINF:-1 tvg-id="I591.62496.schedulesdirect.org" tvg-name="Investigation Discovery HD" group-title="Documentaries",Investigation Discovery HD
+http://88.212.15.50/live/test_id_hevc_atktv/playlist.m3u8
+#EXTINF:-1 tvg-name="Nat Geo (LatAm)" group-title="Documentaries",Nat Geo (LatAm)
+http://15.204.246.24:8080/NatGeoHD/index.m3u8
+#EXTINF:-1 tvg-name="Nat Geo HD" group-title="Documentaries",Nat Geo HD
+http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic HD (BG)" group-title="Documentaries",National Geographic HD (BG)
+http://213.91.179.28:8000/play/a0ct
+#EXTINF:-1 tvg-id="I780.23305.schedulesdirect.org" tvg-name="National Geographic Wild HD" group-title="Documentaries",National Geographic Wild HD
+http://88.212.15.50/live/test_ngw/playlist.m3u8
+#EXTINF:-1 tvg-name="Pluto TV Science" group-title="Documentaries",Pluto TV Science
+https://jmp2.uk/plu-563a970aa1a1f7fe7c9daad7.m3u8
+#EXTINF:-1 tvg-name="Polsat Viasat History HD (PL)" group-title="Documentaries",Polsat Viasat History HD (PL)
+http://92.114.85.87:8015/play/a005/index.m3u8
+#EXTINF:-1 tvg-name="Science & Vie TV" group-title="Documentaries",Science & Vie TV
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Science Channel" group-title="Documentaries",Science Channel
+http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-id="I1236.17454.schedulesdirect.org" tvg-name="TLC HD" group-title="Documentaries",TLC HD
+http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
+#EXTINF:-1 tvg-name="TVS Hollywood History" group-title="Documentaries",TVS Hollywood History
+https://rpn.bozztv.com/gusa/gusa-tvshollywoohistory/index.m3u8
+#EXTINF:-1 tvg-name="True History HD" group-title="Documentaries",True History HD
+https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-name="Viasat History HD (PL)" group-title="Documentaries",Viasat History HD (PL)
+http://88.212.15.50/live/test_viasat_history_atk_tv/playlist.m3u8
+#EXTINF:-1 tvg-name="AMC Europe" group-title="Movies & General",AMC Europe
+http://212.70.131.37:8000/play/a05k
+#EXTINF:-1 tvg-id="I254.10021.schedulesdirect.org" tvg-name="AMC HD" group-title="Movies & General",AMC HD
+http://141.94.193.53:80/AMC_HD/index.m3u8
+#EXTINF:-1 tvg-name="Bravo Vault" group-title="Movies & General",Bravo Vault
+https://xumo-xumoent-vc-114-x0p7i.fast.nbcuni.com/live/master.m3u8
+#EXTINF:-1 tvg-name="CBS 3 Omaha NE (KMTV)" group-title="Movies & General",CBS 3 Omaha NE (KMTV)
+https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Cine Sony HD" group-title="Movies & General",Cine Sony HD
+http://186.148.196.82:8001/play/a0a4
+#EXTINF:-1 tvg-name="Comedy Central Animation" group-title="Movies & General",Comedy Central Animation
+https://jmp2.uk/plu-64f8a949f5b5e4000862467c.m3u8
+#EXTINF:-1 tvg-id="I389.66615.schedulesdirect.org" tvg-name="Comedy Central HD" group-title="Movies & General",Comedy Central HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Comedy Central Pluto TV" group-title="Movies & General",Comedy Central Pluto TV
+https://jmp2.uk/plu-5f357e91b18f0b00073583d2.m3u8
+#EXTINF:-1 tvg-name="Comedy Central Roast" group-title="Movies & General",Comedy Central Roast
+https://jmp2.uk/plu-6641fd41b18d700008e7e2b8.m3u8
+#EXTINF:-1 tvg-name="Comedy Central South Park" group-title="Movies & General",Comedy Central South Park
+https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
+#EXTINF:-1 tvg-id="I236.10989.schedulesdirect.org" tvg-name="E! HD" group-title="Movies & General",E! HD
+http://23.237.104.106:8080/USA_E/index.m3u8
+#EXTINF:-1 tvg-id="I764.17447.schedulesdirect.org" tvg-name="MTV HD" group-title="Movies & General",MTV HD
+http://23.237.104.106:8080/USA_MTV/index.m3u8
+#EXTINF:-1 tvg-id="I572.49141.schedulesdirect.org" tvg-name="MTV Live HD" group-title="Movies & General",MTV Live HD
+http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
+#EXTINF:-1 tvg-name="MTV Spankin' New" group-title="Movies & General",MTV Spankin' New
+https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8
+#EXTINF:-1 tvg-name="MTV Spankin’ New" group-title="Movies & General",MTV Spankin’ New
+https://jmp2.uk/plu-6541010f770cf1000866be98.m3u8
+#EXTINF:-1 tvg-name="MTV Sub HD" group-title="Movies & General",MTV Sub HD
+https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
+#EXTINF:-1 tvg-name="MTV3 HD" group-title="Movies & General",MTV3 HD
+https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
+#EXTINF:-1 tvg-name="Nick/Comedy Central +1" group-title="Movies & General",Nick/Comedy Central +1
+http://90.183.52.46:4000/play/a046/index.m3u8
+#EXTINF:-1 tvg-id="I241.11163.schedulesdirect.org" tvg-name="Paramount Network HD" group-title="Movies & General",Paramount Network HD
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+#EXTINF:-1 tvg-name="SUMtv English" group-title="Movies & General",SUMtv English
+https://bozztv.com/uni10rtmp/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="SUMtv Latino" group-title="Movies & General",SUMtv Latino
+https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony Aath HD" group-title="Movies & General",Sony Aath HD
+http://27.124.71.27/Sony_Aath/index.m3u8
+#EXTINF:-1 tvg-id="I1137.31759.schedulesdirect.org" tvg-name="Sony Channel HD" group-title="Movies & General",Sony Channel HD
+http://138.121.15.230:9002/SONY/index.m3u8
+#EXTINF:-1 tvg-id="I1140.116704.schedulesdirect.org" tvg-name="Sony Max HD" group-title="Movies & General",Sony Max HD
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
+#EXTINF:-1 tvg-name="Sony Movies HD" group-title="Movies & General",Sony Movies HD
+https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony One Blacklist HD" group-title="Movies & General",Sony One Blacklist HD
+https://06cb85ad6ccb4a6b97f561e62d16ad3f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-822-FR-SONYONETHEBLACKLIST-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony One Favoris HD" group-title="Movies & General",Sony One Favoris HD
+https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony One Hits Action HD" group-title="Movies & General",Sony One Hits Action HD
+https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony One Hits Comedie HD" group-title="Movies & General",Sony One Hits Comedie HD
+https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony Sports Ten 3 Hindi HD" group-title="Movies & General",Sony Sports Ten 3 Hindi HD
+https://r2.amml.in/sony-ten-3-hd/live.m3u8
+#EXTINF:-1 tvg-id="I245.42642.schedulesdirect.org" tvg-name="TNT HD HD" group-title="Movies & General",TNT HD HD
+http://s7.merlive.am/tnthd/index.m3u8
+#EXTINF:-1 tvg-name="TNT Novelas HD" group-title="Movies & General",TNT Novelas HD
+http://190.93.224.42/TNT-NOVELAS/index.m3u8
+#EXTINF:-1 tvg-name="TNT Sports Premium ArgentinaHD HD" group-title="Movies & General",TNT Sports Premium ArgentinaHD HD
+http://181.78.79.131:8000/play/a0q9
+#EXTINF:-1 tvg-name="UMTV HD" group-title="Movies & General",UMTV HD
+https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
+#EXTINF:-1 tvg-name="Yo! MTV" group-title="Movies & General",Yo! MTV
+https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
+#EXTINF:-1 tvg-id="I867.79027.schedulesdirect.org" tvg-name="Premier Sports 1" group-title="Premier League / UK Sport",Premier Sports 1
+https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
+#EXTINF:-1 tvg-id="I869.109162.schedulesdirect.org" tvg-name="Premier Sports 2" group-title="Premier League / UK Sport",Premier Sports 2
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+#EXTINF:-1 tvg-name="Sky Sports ACTION" group-title="Premier League / UK Sport",Sky Sports ACTION
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237524
+#EXTINF:-1 tvg-id="I1001.104327.schedulesdirect.org" tvg-name="Sky Sports FOOTBALL" group-title="Premier League / UK Sport",Sky Sports FOOTBALL
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237521
+#EXTINF:-1 tvg-id="I1000.49609.schedulesdirect.org" tvg-name="Sky Sports MAIN EVENT" group-title="Premier League / UK Sport",Sky Sports MAIN EVENT
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237519
+#EXTINF:-1 tvg-id="I1093.100265.schedulesdirect.org" tvg-name="Sky Sports MIX" group-title="Premier League / UK Sport",Sky Sports MIX
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237522
+#EXTINF:-1 tvg-name="Sky Sports PLUS" group-title="Premier League / UK Sport",Sky Sports PLUS
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237523
+#EXTINF:-1 tvg-id="I1098.89362.schedulesdirect.org" tvg-name="Sky Sports PREMIER LEAGUE" group-title="Premier League / UK Sport",Sky Sports PREMIER LEAGUE
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/100679
+#EXTINF:-1 tvg-name="TNT Sports" group-title="Premier League / UK Sport",TNT Sports
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165367
+#EXTINF:-1 tvg-name="TNT Sports HD ARG" group-title="Premier League / UK Sport",TNT Sports HD ARG
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165975
+#EXTINF:-1 tvg-name="DAZN LaLiga 1" group-title="LaLiga / Football",DAZN LaLiga 1
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/251533
+#EXTINF:-1 tvg-name="DAZN LaLiga 2" group-title="LaLiga / Football",DAZN LaLiga 2
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/251530
+#EXTINF:-1 tvg-name="Sky Sport LaLiga" group-title="LaLiga / Football",Sky Sport LaLiga
+http://179.60.224.196:8000/play/a0i7/index.m3u8
+#EXTINF:-1 tvg-name="BEIN ESP" group-title="beIN Sports",BEIN ESP
+https://bein-esp-xumo.amagi.tv/playlistR480p.m3u8
+#EXTINF:-1 tvg-id="I1412.91308.schedulesdirect.org" tvg-name="beIN Sports" group-title="beIN Sports",beIN Sports
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 1" group-title="beIN Sports",beIN Sports 1
+https://amg01334-beinsportsllc-beinxtraesp-localnow-aekzc.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 tvg-name="beIN Sports 2" group-title="beIN Sports",beIN Sports 2
+http://190.83.9.222:8000/play/ca129
+#EXTINF:-1 tvg-name="beIN Sports 3" group-title="beIN Sports",beIN Sports 3
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/89342.ts
+#EXTINF:-1 tvg-name="beIN Sports 4" group-title="beIN Sports",beIN Sports 4
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78381.ts
+#EXTINF:-1 tvg-name="beIN Sports 5" group-title="beIN Sports",beIN Sports 5
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78382.ts
+#EXTINF:-1 tvg-name="beIN Sports 6" group-title="beIN Sports",beIN Sports 6
+http://foxbleu-cdn.com/live/e8:aa:cb:c4:bf:92/aMzpeeG/78383.ts
+#EXTINF:-1 tvg-name="beIN Sports 7" group-title="beIN Sports",beIN Sports 7
+https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/652316.ts
+#EXTINF:-1 tvg-name="beIN Sports EXTRA 2" group-title="beIN Sports",beIN Sports EXTRA 2
+https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
+#EXTINF:-1 tvg-name="beIN Sports XTRA" group-title="beIN Sports",beIN Sports XTRA
+https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
+#EXTINF:-1 tvg-name="beIN Sports XTRA (1080P)" group-title="beIN Sports",beIN Sports XTRA (1080P)
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="beIN Sports XTRA EN ESPANOL (1080P)" group-title="beIN Sports",beIN Sports XTRA EN ESPANOL (1080P)
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+#EXTINF:-1 tvg-name="beIN Sports XTRA EN ESPAÑOL" group-title="beIN Sports",beIN Sports XTRA EN ESPAÑOL
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol1080.m3u8
+#EXTINF:-1 tvg-name="ABC News" group-title="World News HD",ABC News
+https://c.mjh.nz/abc-news.m3u8
+#EXTINF:-1 tvg-name="Arirang World" group-title="World News HD",Arirang World
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
+#EXTINF:-1 tvg-id="I115.19037.schedulesdirect.org" tvg-name="BBC News" group-title="World News HD",BBC News
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-name="Bloomberg" group-title="World News HD",Bloomberg
+https://bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-name="Bloomberg TV" group-title="World News HD",Bloomberg TV
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1 tvg-name="Bloomberg TV+" group-title="World News HD",Bloomberg TV+
+https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8
+#EXTINF:-1 tvg-name="Bloomberg Television (Europe)" group-title="World News HD",Bloomberg Television (Europe)
+https://bloomberg.com/media-manifest/streams/eu.m3u8
+#EXTINF:-1 tvg-name="Bloomberg Television (US)" group-title="World News HD",Bloomberg Television (US)
+https://bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-id="I380.17664.schedulesdirect.org" tvg-name="CNN International" group-title="World News HD",CNN International
+https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
+#EXTINF:-1 tvg-name="Euronews English" group-title="World News HD",Euronews English
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+#EXTINF:-1 tvg-name="Global News" group-title="World News HD",Global News
+https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8
+#EXTINF:-1 tvg-id="I349.87925.schedulesdirect.org" tvg-name="Newsmax TV" group-title="World News HD",Newsmax TV
+https://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8
+#EXTINF:-1 tvg-id="I1049.16234.schedulesdirect.org" tvg-name="Sky News" group-title="World News HD",Sky News
+https://dash4.antik.sk/live/test_skynews/playlist.m3u8
+#EXTINF:-1 tvg-name="Sky News Weather" group-title="World News HD",Sky News Weather
+https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-id="I1283.105269.schedulesdirect.org" tvg-name="TRT World" group-title="World News HD",TRT World
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-name="TVP World" group-title="World News HD",TVP World
+https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
+#EXTINF:-1 tvg-name="TalkTV" group-title="World News HD",TalkTV
+https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
+#EXTINF:-1 tvg-id="I1382.114980.schedulesdirect.org" tvg-name="WION" group-title="World News HD",WION
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1 tvg-name="Amarin TV" group-title="Thai Premium",Amarin TV
+https://live-us1.thaimomo.com/live-as/chamarin-2/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 5 HD" group-title="Thai Premium",Channel 5 HD
+https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8
+#EXTINF:-1 tvg-name="Channel 7 HD" group-title="Thai Premium",Channel 7 HD
+https://live-cdn.ch7.com/out/v1/eafeb02c55b64a15b278b1e66c7fc776/playlist_10.m3u8
+#EXTINF:-1 tvg-name="GMM 25" group-title="Thai Premium",GMM 25
+https://live-us1.thaimomo.com/live-as/chgmmchannel-3/playlist.m3u8
+#EXTINF:-1 tvg-name="MCOT HD" group-title="Thai Premium",MCOT HD
+https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="MONO 29" group-title="Thai Premium",MONO 29
+https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
+#EXTINF:-1 tvg-name="NBT 2 HD" group-title="Thai Premium",NBT 2 HD
+https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Nation TV" group-title="Thai Premium",Nation TV
+https://live-us1.thaimomo.com/live-as/chNation-3/playlist.m3u8
+#EXTINF:-1 tvg-name="One 31" group-title="Thai Premium",One 31
+https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8
+#EXTINF:-1 tvg-name="Thai PBS" group-title="Thai Premium",Thai PBS
+https://thaipbs-live.cdn.byteark.com/live/playlist.m3u8
+#EXTINF:-1 tvg-name="Thairath TV" group-title="Thai Premium",Thairath TV
+https://live-us1.thaimomo.com/live-as/chthairathhd-3/playlist.m3u8
+#EXTINF:-1 tvg-name="Top News" group-title="Thai Premium",Top News
+https://live.topnews.co.th/hls/topnews.m3u8
+#EXTINF:-1 tvg-name="True4U" group-title="Thai Premium",True4U
+https://live-us1.thaimomo.com/live-as/chTrue4u-2/playlist.m3u8
+#EXTINF:-1 tvg-name="Workpoint TV" group-title="Thai Premium",Workpoint TV
+https://live-us1.thaimomo.com/live-as/chworkpointt-3/playlist.m3u8
+#EXTINF:-1 tvg-name="13 Siam Thai" group-title="Thai Free TV",13 Siam Thai
+https://live.x2.co.th/live/13livetv-th.m3u8
+#EXTINF:-1 tvg-name="3HD" group-title="Thai Free TV",3HD
+https://live-us1.thaimomo.com/live-as/ch3hd-3/playlist.m3u8
+#EXTINF:-1 tvg-name="Baan Baan TV 73" group-title="Thai Free TV",Baan Baan TV 73
+https://vdo.plathong.net/live8794/live8794/playlist.m3u8
+#EXTINF:-1 tvg-name="Boom" group-title="Thai Free TV",Boom
+https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
+#EXTINF:-1 tvg-name="Boonniyom TV" group-title="Thai Free TV",Boonniyom TV
+https://live.x2.co.th/live/bntv.m3u8
+#EXTINF:-1 tvg-name="Channel 5" group-title="Thai Free TV",Channel 5
+https://nodelive.thaitv5hd.com/hls/tv5hdlive-for-thaitv5hdcom/master.m3u8
+#EXTINF:-1 tvg-name="Channel 7" group-title="Thai Free TV",Channel 7
+https://live-cdn.ch7.com/out/v1/eafeb02c55b64a15b278b1e66c7fc776/playlist_10.m3u8
+#EXTINF:-1 tvg-name="Channel 8" group-title="Thai Free TV",Channel 8
+https://live-us1.thaimomo.com/live-as/cheight-3/playlist.m3u8
+#EXTINF:-1 tvg-name="Charoen Cable 37 TV" group-title="Thai Free TV",Charoen Cable 37 TV
+http://www5.cabletv.co.th/StreamToCTV/cablechannel/playlist.m3u8
+#EXTINF:-1 tvg-name="Cool Channel" group-title="Thai Free TV",Cool Channel
+https://live-iptv.cool-channel.com/cool/live-720P.m3u8
+#EXTINF:-1 tvg-name="DLTV 1" group-title="Thai Free TV",DLTV 1
+https://cdn-live.dltv.ac.th/dltv01.m3u8
+#EXTINF:-1 tvg-name="DLTV 10" group-title="Thai Free TV",DLTV 10
+https://cdn-live.dltv.ac.th/dltv10.m3u8
+#EXTINF:-1 tvg-name="DLTV 11" group-title="Thai Free TV",DLTV 11
+https://cdn-live.dltv.ac.th/dltv11.m3u8
+#EXTINF:-1 tvg-name="DLTV 12" group-title="Thai Free TV",DLTV 12
+https://cdn-live.dltv.ac.th/dltv12.m3u8
+#EXTINF:-1 tvg-name="DLTV 13" group-title="Thai Free TV",DLTV 13
+https://cdn-live.dltv.ac.th/dltv13.m3u8
+#EXTINF:-1 tvg-name="DLTV 14" group-title="Thai Free TV",DLTV 14
+https://cdn-live.dltv.ac.th/dltv14.m3u8
+#EXTINF:-1 tvg-name="DLTV 15" group-title="Thai Free TV",DLTV 15
+https://cdn-live.dltv.ac.th/dltv15.m3u8
+#EXTINF:-1 tvg-name="DLTV 2" group-title="Thai Free TV",DLTV 2
+https://cdn-live.dltv.ac.th/dltv02.m3u8
+#EXTINF:-1 tvg-name="DLTV 3" group-title="Thai Free TV",DLTV 3
+https://cdn-live.dltv.ac.th/dltv03.m3u8
+#EXTINF:-1 tvg-name="DLTV 4" group-title="Thai Free TV",DLTV 4
+https://cdn-live.dltv.ac.th/dltv04.m3u8
+#EXTINF:-1 tvg-name="DLTV 5" group-title="Thai Free TV",DLTV 5
+https://cdn-live.dltv.ac.th/dltv05.m3u8
+#EXTINF:-1 tvg-name="DLTV 6" group-title="Thai Free TV",DLTV 6
+https://cdn-live.dltv.ac.th/dltv06.m3u8
+#EXTINF:-1 tvg-name="DLTV 7" group-title="Thai Free TV",DLTV 7
+https://cdn-live.dltv.ac.th/dltv07.m3u8
+#EXTINF:-1 tvg-name="DLTV 8" group-title="Thai Free TV",DLTV 8
+https://cdn-live.dltv.ac.th/dltv08.m3u8
+#EXTINF:-1 tvg-name="DLTV 9" group-title="Thai Free TV",DLTV 9
+https://cdn-live.dltv.ac.th/dltv09.m3u8
+#EXTINF:-1 tvg-name="Good Idea TV" group-title="Thai Free TV",Good Idea TV
+http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="Halal TV" group-title="Thai Free TV",Halal TV
+https://vdo.plathong.net/Halaltv/Halaltv/playlist.m3u8
+#EXTINF:-1 tvg-name="Lanthung TV" group-title="Thai Free TV",Lanthung TV
+https://live-us1.thaimomo.com/live-as/chlantung-2/playlist.m3u8
+#EXTINF:-1 tvg-name="NBT TV Chiang Mai" group-title="Thai Free TV",NBT TV Chiang Mai
+https://cdn-edge.iiptvcdn.com/live_event/smil:4f6e-aa34-2034-5492-c82d.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="NBT World" group-title="Thai Free TV",NBT World
+https://cdn-edge.iiptvcdn.com/live_event/smil:d36f-93c1-9c58-fdcc-427f.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="New TM" group-title="Thai Free TV",New TM
+https://vdo.plathong.net/flash7253/flash7253/playlist.m3u8
+#EXTINF:-1 tvg-name="News1" group-title="Thai Free TV",News1
+https://live-us1.thaimomo.com/live-as/chnews1-2/playlist.m3u8
+#EXTINF:-1 tvg-name="R Channel" group-title="Thai Free TV",R Channel
+http://180.180.243.239/streams/3/hls
+#EXTINF:-1 tvg-name="Rama Channel" group-title="Thai Free TV",Rama Channel
+https://ramach.ddns.net/live/ramalive/index.m3u8
+#EXTINF:-1 tvg-name="SBB TV" group-title="Thai Free TV",SBB TV
+https://cdn-th-vip2.livestreaming.in.th/watsanghathan/watsanghathan/playlist.m3u8
+#EXTINF:-1 tvg-name="SBT TV" group-title="Thai Free TV",SBT TV
+http://122.155.12.107:1935/live/sbt_tv_aac_300/playlist.m3u8
+#EXTINF:-1 tvg-name="STOU Channel" group-title="Thai Free TV",STOU Channel
+https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8
+#EXTINF:-1 tvg-name="Suwannabhumi Channel" group-title="Thai Free TV",Suwannabhumi Channel
+https://live.bangkokstream.com:19360/suwannabhumi/suwannabhumi.m3u8
+#EXTINF:-1 tvg-name="T Sports 7" group-title="Thai Free TV",T Sports 7
+https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+#EXTINF:-1 tvg-name="TNN16" group-title="Thai Free TV",TNN16
+https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
+#EXTINF:-1 tvg-name="TV Muslim Thailand" group-title="Thai Free TV",TV Muslim Thailand
+https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
+#EXTINF:-1 tvg-name="Thai Chaiyo" group-title="Thai Free TV",Thai Chaiyo
+https://live.thaichaiyo.tv/tcy/live-transmux.m3u8
+#EXTINF:-1 tvg-name="Umm TV" group-title="Thai Free TV",Umm TV
+https://live-us1.thaimomo.com/live-as/chtvb-2/playlist.m3u8
+#EXTINF:-1 tvg-name="Vipa TV" group-title="Thai Free TV",Vipa TV
+https://fastly.live.brightcove.com/1846248737588002042/ap-southeast-1/6075037809001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoibzRoaGc2LmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjA3NTAzNzgwOTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDc1MDM3ODA5MDAxIl0sImp0aSI6IjE4NDYyNDg3Mzc1ODgwMDIwNDIifQ.HbjGHxGv87ivAdsCtAdEDjj2SVCfRnCUMYWn2fCkVPY/playlist-hls.m3u8
+#EXTINF:-1 tvg-name="White Channel" group-title="Thai Free TV",White Channel
+http://symc-cdn.violin.co.th:1935/tndedge/whitechannel/chunklist.m3u8
+#EXTINF:-1 tvg-name="World Entertainment TV 42" group-title="Thai Free TV",World Entertainment TV 42
+http://3bb.engatetv.com:25461/hstn/line/147
+#EXTINF:-1 tvg-name="Zabb Channel" group-title="Thai Free TV",Zabb Channel
+https://vdo.plathong.net/flash7057/flash7057/playlist.m3u8
+#EXTINF:-1 tvg-id="I115.19037.schedulesdirect.org" tvg-name="BBC News HD" group-title="UK Live TV",BBC News HD
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1 tvg-name="BBC News North America HD" group-title="UK Live TV",BBC News North America HD
+http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
+#EXTINF:-1 tvg-name="ITV HD" group-title="UK Live TV",ITV HD
+http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
+#EXTINF:-1 tvg-name="Fox Business Network" group-title="News & Sport",Fox Business Network
+https://tvsen6.aynaott.com/foxbusiness/index.m3u8
+#EXTINF:-1 tvg-id="I360.16374.schedulesdirect.org" tvg-name="Fox News Channel" group-title="News & Sport",Fox News Channel
+https://tvsen6.aynaott.com/foxnews/index.m3u8
+#EXTINF:-1 tvg-name="Fox News Radio HD" group-title="News & Sport",Fox News Radio HD
+https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
+#EXTINF:-1 tvg-name="Fox Sports 1 HD" group-title="News & Sport",Fox Sports 1 HD
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+#EXTINF:-1 tvg-name="Fox Sports News HD" group-title="News & Sport",Fox Sports News HD
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
