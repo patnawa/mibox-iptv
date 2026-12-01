@@ -220,3 +220,29 @@ unreliable and hit **Update playlist** after any GitHub edit (or do it over adb)
   descriptions are `Navigate up / Search… / Multiple favorites / Sorting / View`.
 - Top-level activities: `.StartActivity` -> `.MainActivity`; `SettingsActivity`,
   `PlaylistActivity`, `MoreSettingsActivity`, `channelList.ChannelListActivity`.
+
+## 2026-12-01 — Premier League group: 8 of 10 verified playing
+
+Tested every channel of `Premier League / UK Sport` on the box in Televizo, measuring per-uid
+rx bytes (`/proc/net/xt_qtaguid/stats`, uid 10070) for 7 s after a 14 s settle:
+
+    Premier Sports 1 (DRM)       0 MB  FAIL   <- CENC DASH, no license URL
+    Premier Sports 2 (DRM)       0 MB  FAIL   <- CENC DASH, no license URL
+    Sky Sports ACTION            6 MB  PLAYING
+    Sky Sports FOOTBALL          8 MB  PLAYING
+    Sky Sports MAIN EVENT       21 MB  PLAYING
+    Sky Sports MIX                1 MB  PLAYING
+    Sky Sports PLUS               4 MB  PLAYING
+    Sky Sports PREMIER LEAGUE    2 MB  PLAYING
+    TNT Sports                    2 MB  PLAYING
+    TNT Sports HD ARG             1 MB  PLAYING
+
+The 8 Sky/TNT feeds are the single-use-token portal channels that used to fail in Kodi —
+they work in Televizo with no patch, because ExoPlayer re-requests the portal URL each open.
+
+The 2 `(DRM)` channels also carry live EPG, so a tile appearing in the list proves nothing;
+they fail because the MPD declares Widevine/PlayReady but ships no `<laurl>` — there is no
+license server to ask, so no player can decrypt them. Replacements were searched again:
+the only external Premier Sports feeds are `amg19223-*.playout.now3.amagi.tv`, which return
+**403 to every User-Agent** (browser, VLC, okhttp) and to a premierleague-style Referer —
+geo-locked to the Philippines. Nothing better exists, so they stay, labelled, in the group.
