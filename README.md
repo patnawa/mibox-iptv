@@ -137,3 +137,48 @@ from Thailand the UK feeds are geo-blocked (403 on every stmify/CDN URL, 404 on 
   problem, not the stream.
 - The single-use-token trap applies to **any** portal of this kind: if a channel works in a
   PC player but not on the box, hit the edge URL twice with curl before blaming the box.
+
+## 2026-12-01 — one IPTV app: **Televizo** (TiviMate and Kodi removed)
+
+Three IPTV apps were competing. Tested each against the same Premier League stream
+(`Sky Sports MAIN EVENT`, a single-use-token portal URL) and measured real throughput
+(`/proc/net/xt_qtaguid/stats`, rx bytes per app uid) rather than trusting the UI:
+
+| app | plays token channels | EPG | playlist refresh | verdict |
+|---|---|---|---|---|
+| **Televizo 1.9.9.44** | **yes, 14-15 MB/8s** | yes, logos + programme titles | from the GitHub raw URL | **keep** |
+| Kodi 21.3 | yes, but only after the `ffmpegdirect` KODIPROP patch | yes | yes | removed (heavy: ~70 MB data, needs a patch to work at all) |
+| TiviMate 4.7.0 | n/a | best guide | **no** — free tier locks the URL field, stuck on the dead `http://10.8.0.187:8080/final5.m3u`, categories render empty | removed |
+
+Why Televizo wins: ExoPlayer re-requests the **portal** URL on every open, so it always gets a
+fresh redirect token — it never hits the single-use-token 555 bug that made Kodi need the
+KODIPROP patch in the first place. It needs no premium for playback, has a real guide, and its
+playlist lives on the GitHub raw URL so edits here propagate on refresh.
+
+Verified after consolidation: Sky Sports MAIN EVENT, TNT Sports and Sky Sports PLUS all
+pulled 2-15 MB/8s (i.e. genuinely playing, not stalled).
+
+**Restore either app** (both were removed with data kept): reinstall from the APK —
+`adb install apk/TiviMate-4.7.0-base.apk` — Kodi needs a fresh armv7 APK from kodi.tv.
+The `#KODIPROP` lines left in `final5.m3u` are inert for every player except Kodi; they cost
+nothing and make the playlist Kodi-correct if it ever comes back.
+
+### Final app roster (3rd party)
+`com.ottplay.ottplay` Televizo (IPTV) · `org.smarttube.stable` SmartTube (YouTube, no ads) ·
+`org.videolan.vlc` VLC · `com.leanbitlab.ltvL` launcher.
+Play Store removed again after the A/B test: it was ~109 MB of RAM in two processes and
+Televizo runs fine without it (install apps with `adb install`; restore with
+`adb shell pm install-existing com.android.vending`).
+Box after all work: **48 -> 47 packages, MemAvailable ~1.14 GB** (was 848 MB at the start).
+
+### Driving a leanback TV app over adb, without a remote
+- `uiautomator dump` **steals focus** on this box and the launcher takes the screen back —
+  which looks exactly like the app crashing. Use `screencap` crop + `input tap x y`, and
+  assert with `dumpsys activity activities | grep mResumedActivity`.
+- `input tap` needs `x y` **space-separated** (`tap 159 625`), not `x,y`.
+- Screencap never shows the video plane: a playing channel is a black rectangle. Prove
+  playback with per-uid rx bytes, not pixels.
+- A playing live channel's top-left counter is a **clock** (04:49 PM), not elapsed time.
+- Televizo activities: `.StartActivity` -> `.MainActivity` -> `.channelList.ChannelListActivity`
+  -> `.channelDetails.ChannelDetailsActivity` (playback starts on the details screen).
+  `.MainActivity` is not exported, so always launch `.StartActivity`.
