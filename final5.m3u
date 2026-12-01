@@ -172,24 +172,44 @@ https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u
 #EXTINF:-1 tvg-name="Yo! MTV" group-title="Movies & General",Yo! MTV
 https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
 #EXTINF:-1 tvg-id="I867.79027.schedulesdirect.org" tvg-name="Premier Sports 1" group-title="Premier League / UK Sport",Premier Sports 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
 #EXTINF:-1 tvg-id="I869.109162.schedulesdirect.org" tvg-name="Premier Sports 2" group-title="Premier League / UK Sport",Premier Sports 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
 #EXTINF:-1 tvg-name="Sky Sports ACTION" group-title="Premier League / UK Sport",Sky Sports ACTION
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237524
 #EXTINF:-1 tvg-id="I1001.104327.schedulesdirect.org" tvg-name="Sky Sports FOOTBALL" group-title="Premier League / UK Sport",Sky Sports FOOTBALL
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237521
 #EXTINF:-1 tvg-id="I1000.49609.schedulesdirect.org" tvg-name="Sky Sports MAIN EVENT" group-title="Premier League / UK Sport",Sky Sports MAIN EVENT
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237519
 #EXTINF:-1 tvg-id="I1093.100265.schedulesdirect.org" tvg-name="Sky Sports MIX" group-title="Premier League / UK Sport",Sky Sports MIX
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237522
 #EXTINF:-1 tvg-name="Sky Sports PLUS" group-title="Premier League / UK Sport",Sky Sports PLUS
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237523
 #EXTINF:-1 tvg-id="I1098.89362.schedulesdirect.org" tvg-name="Sky Sports PREMIER LEAGUE" group-title="Premier League / UK Sport",Sky Sports PREMIER LEAGUE
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/100679
 #EXTINF:-1 tvg-name="TNT Sports" group-title="Premier League / UK Sport",TNT Sports
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165367
 #EXTINF:-1 tvg-name="TNT Sports HD ARG" group-title="Premier League / UK Sport",TNT Sports HD ARG
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165975
 #EXTINF:-1 tvg-name="DAZN LaLiga 1" group-title="LaLiga / Football",DAZN LaLiga 1
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/251533
