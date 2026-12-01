@@ -419,5 +419,3 @@ https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
 #EXTINF:-1 tvg-name="Fox Sports News HD" group-title="News & Sport",Fox Sports News HD
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
-#EXTINF:-1 group-title="ZZ-GITHUB-TEST",GITHUB-PULL-OK
-http://88.212.15.50/live/test_cinemax2_hd_hevc/playlist.m3u8
