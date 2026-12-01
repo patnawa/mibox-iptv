@@ -246,3 +246,19 @@ license server to ask, so no player can decrypt them. Replacements were searched
 the only external Premier Sports feeds are `amg19223-*.playout.now3.amagi.tv`, which return
 **403 to every User-Agent** (browser, VLC, okhttp) and to a premierleague-style Referer —
 geo-locked to the Philippines. Nothing better exists, so they stay, labelled, in the group.
+
+## 2026-12-01 — dead DRM channels removed
+
+`Premier Sports 1 (DRM)` and `Premier Sports 2 (DRM)` deleted from `final5.m3u` (commit
+`0a5758d`), together with their `#KODIPROP:inputstream=inputstream.adaptive` lines.
+`Premier League / UK Sport` is now 8 entries, all verified playing.
+
+Applied on the box and verified: groups drawer reads `Premier League / UK Sport  8`,
+`grep -c DRM` over the app's UI dump returns 0, and Sky Sports MAIN EVENT still pulls
+11 MB/7 s after the edit.
+
+To re-add them if a license server ever appears:
+    #EXTINF:-1 group-title="Premier League / UK Sport",Premier Sports 1
+    #KODIPROP:inputstream=inputstream.adaptive
+    #KODIPROP:inputstream.adaptive.manifest_type=mpd
+    https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
