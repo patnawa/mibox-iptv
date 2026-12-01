@@ -182,3 +182,41 @@ Box after all work: **48 -> 47 packages, MemAvailable ~1.14 GB** (was 848 MB at 
 - Televizo activities: `.StartActivity` -> `.MainActivity` -> `.channelList.ChannelListActivity`
   -> `.channelDetails.ChannelDetailsActivity` (playback starts on the details screen).
   `.MainActivity` is not exported, so always launch `.StartActivity`.
+
+## 2026-12-01 — verified the app really pulls the list from GitHub
+
+Televizo -> Settings -> Playlists shows the source and its last download:
+
+    Free IPTV
+    https://raw.githubusercontent.com/patnawa/mibox-iptv/main/final5.m3u
+    Updated: 1 December 2026 — 05:22:40 PM
+
+**Round-trip proof** (do this whenever you doubt the chain):
+1. append a throwaway channel to `final5.m3u`, commit, push;
+2. poll until raw serves it (`curl ...?cb=$RANDOM | grep <marker>`) — the CDN caches
+   for a few minutes, so a push is **not** visible immediately (took 8 x 15 s here);
+3. in the app: Settings -> Update playlist -> **Yes**, wait ~20 s;
+4. the new group appears in the groups drawer. Removing the marker and repeating made it
+   disappear again -> the box's list is genuinely GitHub's content, not a stale local copy.
+
+`ZZ-GITHUB-TEST` / `GITHUB-PULL-OK` was that marker; it is gone from the playlist and from
+the box. Current group counts on the box match the file exactly, e.g.
+`Premier League / UK Sport 10`, `All channels 200`, `Documentaries 35`, `Thai Free TV 47`.
+
+**"How often to update?" = Everyday**, but it did not refresh on its own between
+30 Nov 22:40 and 1 Dec 17:22 despite many app restarts — treat auto-update as
+unreliable and hit **Update playlist** after any GitHub edit (or do it over adb).
+
+### Reading the app's state over adb (no root, config is in private storage)
+- `uiautomator dump` **works** on `.playlists.PlaylistActivity`, `.settings.SettingsActivity`
+  and `.channelList.ChannelListActivity` (gives the URL + Updated stamp, channel and group
+  names) but returns `ERROR: null root node` on some screens/dialogs — retry or read a
+  screenshot instead.
+- Screenshot **byte size identifies the screen state** without looking at it:
+  plain Settings = 57,250 B, confirm dialog = 65,202 B, dialog result = 82,330 B,
+  groups drawer with the marker = 84,890 B, without = 82,330 B. Cheap state oracle.
+- On `.MainActivity` the top-right icon opens **Settings**; on a channel list the same
+  position is **View** (view mode) — different screens, same coordinates. The top bar
+  descriptions are `Navigate up / Search… / Multiple favorites / Sorting / View`.
+- Top-level activities: `.StartActivity` -> `.MainActivity`; `SettingsActivity`,
+  `PlaylistActivity`, `MoreSettingsActivity`, `channelList.ChannelListActivity`.
