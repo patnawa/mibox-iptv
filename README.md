@@ -84,3 +84,56 @@ No PC server is needed anymore. The old `python3 -m http.server 8080` serving
 Streams are public/free-to-air HLS endpoints gathered from iptv-org indexes, broadcaster
 CDNs and public EPG projects. They rot over time — expect to re-probe and replace dead
 ones.
+
+## 2026-12-01 — "Premier League group cannot open" (fixed)
+
+**Symptom.** Every channel in `Premier League / UK Sport` failed in Kodi with
+`CVideoPlayer::OpenInputStream - error opening`; the rest of the playlist was fine.
+
+**Root cause.** The 8 Sky/TNT entries come from the Xtream portal `vivapro.ddno.us:8080`,
+which answers with a 302 to an edge node (`192.142.x.x:8089/live/play/<token>/<id>`).
+**Those play tokens are single-use.** Proven directly:
+
+    hit 1 -> 200      hit 2 -> 555      hit 3 -> 555      hit 4 (with Range) -> 555
+    (a token reused ~40 min later -> 509 = expired)
+
+Kodi's default file path (`CFileCache` + `CCurlFile`) opens a URL twice — a probe/size pass
+and then the read pass — and reuses the *already-redirected* edge URL. Second open burns an
+already-used token, so the edge returns **555** and the channel never starts:
+
+    CCurlFile::Open - <http://192.142.28.22:8089/live/play/<token>/237524> Failed with code 555
+
+Nothing was wrong with the streams (both the portal and the edge serve fine from a PC) or
+with the box. User-Agent was ruled out: 10 different UAs all returned 200. Concurrency was
+ruled out: 3 parallel fetches all returned 200.
+
+**Fix.** Route those entries through `inputstream.ffmpegdirect`, which makes a single
+connection and never reopens the redirected URL. Added per entry in `final5.m3u`:
+
+    #KODIPROP:inputstream=inputstream.ffmpegdirect
+    #KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+
+Verified on the box: `inputstream.ffmpegdirect: OpenStream()` -> `Input #0, mpegts`
+(1920x1080 h264 50fps + EAC3), `Player.GetActivePlayers` = video, speed 1, no 555.
+
+**Still dead, by design.** `Premier Sports 1/2` are DASH **CENC** (`.../dash/enc/.../cenc.mpd`).
+The MPD declares Widevine (`edef8ba9`) + PlayReady (`9a04f079`) but carries **no `<laurl>`**,
+so there is no license server to ask — they cannot decrypt on any player. Renamed with a
+`(DRM)` suffix and pinned to `inputstream.adaptive` + `manifest_type=mpd` so they fail
+cleanly instead of stalling the group.
+
+**Direct-stream replacement tried and rejected.** iptv-org was probed for these channels;
+from Thailand the UK feeds are geo-blocked (403 on every stmify/CDN URL, 404 on the
+`37.49.224.5` mirrors). Only `TNTSportsPremium.cl` played. The portal stays the right source.
+
+### Useful for next time
+- Kodi JSON-RPC (drive playback without the remote): enable `services.webserver`, then
+  `adb forward tcp:19090 tcp:9090` and speak JSON-RPC over TCP.
+  `PVR.GetChannels {channelgroupid:6}`, `Player.Open {item:{channelid:N}}`,
+  `Player.GetActivePlayers` (empty = it died), `Player.GetProperties {speed}` (1 = playing).
+- Kodi must be the **foreground** app or MediaCodec has no surface: you get
+  `VideoView creation failed!!` and a software-decode fallback that looks like a stream defect.
+- A live channel that "opens then instantly closes" with no 555 is usually this surface
+  problem, not the stream.
+- The single-use-token trap applies to **any** portal of this kind: if a channel works in a
+  PC player but not on the box, hit the edge URL twice with curl before blaming the box.

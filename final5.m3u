@@ -171,11 +171,11 @@ http://181.78.79.131:8000/play/a0q9
 https://60417ddeaf0d9.streamlock.net/montemorelos/videomontemorelos/playlist.m3u8
 #EXTINF:-1 tvg-name="Yo! MTV" group-title="Movies & General",Yo! MTV
 https://jmp2.uk/plu-654102ed770cf1000866c307.m3u8
-#EXTINF:-1 tvg-id="I867.79027.schedulesdirect.org" tvg-name="Premier Sports 1" group-title="Premier League / UK Sport",Premier Sports 1
+#EXTINF:-1 tvg-id="I867.79027.schedulesdirect.org" tvg-name="Premier Sports 1" group-title="Premier League / UK Sport",Premier Sports 1 (DRM)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd
-#EXTINF:-1 tvg-id="I869.109162.schedulesdirect.org" tvg-name="Premier Sports 2" group-title="Premier League / UK Sport",Premier Sports 2
+#EXTINF:-1 tvg-id="I869.109162.schedulesdirect.org" tvg-name="Premier Sports 2" group-title="Premier League / UK Sport",Premier Sports 2 (DRM)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
