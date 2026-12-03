@@ -1,0 +1,63 @@
+# Channel map — 2026-12-03 rebuild
+
+241 channels. The football, sport and documentary groups are now built from a
+premium Xtream panel (Sky/TNT/beIN/Sky Calcio/Bundesliga/Sport TV/DAZN…) and
+every one of them was pulled from the Mi Box itself before being written in.
+
+## Groups
+
+| group | n | what is in it |
+|---|---|---|
+| Football / UK — Sky & TNT | 15 | Sky Sports Main Event (4K feed), Football, Premier League, Action, Mix, Plus, News; TNT Sports 1-4 |
+| Football / UK — Club & Free | 3 | LFC TV, Premier Sports 1, Racing UK |
+| Football / beIN Sports | 20 | beIN 1-9 (Arabic), beIN 1-2 English, beIN FR 1-3, beIN TR 1-5 |
+| Football / Europe | 44 | Sport TV 1-5 + DAZN (PT), ESPN 1-4 + Ziggo (NL), Fox Sports 501-507 (AU), Sky Sport Bundesliga 1-4 + Sky Sport 1/2/Premier League/Top Event (DE), Movistar LaLiga + GOL TV (ES), RMC Sport 1-2 + Canal+ Sport (FR), Sky Sport Uno (IT), Tivibu Spor + S Sport (TR) |
+| Sport / Motorsport & Extra | 12 | Sky Sports F1/Cricket/Golf/Tennis/Racing, Sky Sport MotoGP/NBA/Tennis (IT), Eurosport (NL), Sportdigital (DE) |
+| Sport / US & Asia | 2 | Fox Sports 1, beIN XTRA |
+| Documentaries | 55 | Discovery Channel/Science/Turbo/History (UK), Nat Geo + Wild, Animal Planet, Crime & Investigation, History Hit, DMAX, Quest Red, plus Planète/Histoire/Nat Geo (FR), History/Love Nature/Animal Planet (NL) |
+| Documentaries (US) | 18 | Discovery, History, Nat Geo + Wild, Science, ID, TLC, Military Heroes, MagellanTV, Destination America, Curiosity |
+
+The Thai, movie, news and free-TV groups are carried over from the previous list,
+with only the entries that still answer dropped.
+
+## Why these sources
+
+The old list scraped free HLS feeds (iptv-org style). Those carry no Sky Sports,
+no TNT, and their documentary channels come and go weekly — half of them pointed
+at the wrong channel or were dead. The panel gives real premium feeds of the
+channels that actually show football, and its edge servers deliver 1.5-2 MB/s
+(12-16 Mbps) to this connection, which is what a stable picture needs.
+
+## Evidence
+
+`boxverify.txt` holds the on-device measurements: for every entry the box
+follows the panel redirect and pulls 6-14 s of the stream itself, recording
+HTTP code, bytes and speed. Roughly 100 entries move >1 MB/s on the box's Wi-Fi;
+the rest are slower-starting but deliver.
+
+Panel quirks worth knowing:
+
+* `max_connections: 1` — never probe two panel streams at once, or edges answer
+  555/509. The prober sleeps between items for this reason.
+* A panel URL answers `302` to a **single-use** edge token; the location must be
+  opened exactly once. `tools/probe.py` does that.
+* Edges often close the socket after a few MB. Players reconnect seamlessly; the
+  verifier treats "bytes delivered" as the verdict, not "connection kept".
+* The India edge (192.142.31.30) and the Italian Sport/Calcio edge are dead from
+  here, so Sky Calcio 1-7, DAZN LaLiga (FR), ESPN (AU) and STAR/SONY (IN) are
+  not in the list even though the panel lists them.
+
+## Refresh
+
+```sh
+tools/refresh.sh          # pulls the panel, re-probes, rebuilds, verifies on the box
+tools/refresh.sh --no-box # faster, PC-side probing only
+```
+
+Then commit and push, and in Televizo: Settings → playlists → update.
+
+Scripts: `portal_pull.py` (catalogue), `portal_select.py` (which channels),
+`probe.py` (resolution/bitrate/stability, own TS+SPS parser, no ffmpeg needed),
+`variants.py` (other feeds for dead channels), `build_playlist.py` (names,
+groups, guides), `make_epg.py` (guide), `verify_on_box.py` + `box_report.py`
+(the real test).
