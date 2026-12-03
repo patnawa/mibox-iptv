@@ -61,3 +61,13 @@ Scripts: `portal_pull.py` (catalogue), `portal_select.py` (which channels),
 `variants.py` (other feeds for dead channels), `build_playlist.py` (names,
 groups, guides), `make_epg.py` (guide), `verify_on_box.py` + `box_report.py`
 (the real test).
+
+## Verified playback (not just bytes)
+
+With the new list loaded in Televizo on the box, Sky Sports Main Event ran at
+**19.6 MB in 10 s (15.6 Mbps)** — the box's own Wi-Fi counter, with the channel
+open in the player. The Guide (40 channels with programmes, 2467 entries) came
+down from the same raw URL.
+
+If a channel ever shows "EPG not available", the box has not downloaded the
+guide yet: Settings → Update EPG data.
