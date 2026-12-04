@@ -27,11 +27,13 @@ WANT = {
     "976": ["CA|TSN 1 HD", "CA|TSN 2 HD", "CA|TSN 3 HD", "CA|TSN 4 HD", "CA|TSN 5 HD",
             "CA|Sportsnet One HD", "CA|Sportsnet Ontario HD", "CA|Sportsnet Pacific HD",
             "CA|Sportsnet 360 HD", "CA|Sportsnet East HD", "CA|Sportsnet West HD",
-            "CA|NBA TV HD", "CA|NFL Network HD", "CA|NHL Network HD", "CA|Golf Channel HD"],
+            "CA|NBA TV HD", "CA|NFL Network HD", "CA|NHL Network HD", "CA|Golf Channel HD",
+            "CA|Al Jazeera English"],
     # Australia sport
     "1611": ["AU| ESPN 1 FHD", "AU| ESPN 2 FHD", "AU| beIN Sports 1 FHD",
              "AU| Fox Sports 501 FHD", "AU| Fox Sports 502 FHD", "AU| Fox Sports 503 FHD",
-             "AU| Fox Sports 504 FHD", "AU| Fox Sports 505 FHD", "AU| Fox Sports 506 FHD"],
+             "AU| Fox Sports 504 FHD", "AU| Fox Sports 505 FHD", "AU| Fox Sports 506 FHD",
+             "AU| NITV", "AU| SBS HD", "AU| Outdoor FHD"],
     # Italy / Spain football depth
     "1867": ["IT| SKY SPORT CALCIO HD", "IT| SKY SPORT FOOTBALL HD", "IT| SKY SPORT ARENA HD",
              "IT| SKY Sport Max HD", "IT| SKY SPORT 24 HD", "IT| RAI SPORT HD",
@@ -42,11 +44,17 @@ WANT = {
            "ES| DAZN LALIGA FHD ES", "ES| DAZN F1 FHD ES"],
     "9": ["DE| DAZN 1 HD", "DE| DAZN 2 HD", "DE| Eurosport 1 HD"],
     # international news
-    "461": ["AR|AL JAZEERA ARABIC NOW HD", "AR|AL ARABIYA FHD", "AR|AL HADATH FHD",
+    "461": ["AR|AL JAZEERA ARABIC NOW HD", "AR|AL JAZEERA ARABIC FHD", "AR|AL JAZEERA MUBASHER FHD",
+            "AR|AL ARABIYA FHD", "AR|AL HADATH FHD",
             "AR|BBC Arabic", "AR|DW ARABIC HD", "AR|France 24 Arabic HD",
             "AR|AL MAYADEEN TV", "AR|AL AAN TV"],
+    "1849": ["AR|AL JAZEERA DOCUMENTARY FHD"],
     "725": ["FR|FRANCE 24 HD", "FR|EURONEWS HD", "FR|BFM TV HD", "FR|CNEWS PRIME FHD",
             "FR|LCI HD", "FR|I24 NEWS HD", "FR|TV5MONDE INFO FHD"],
+    # Americas sport
+    "34": ["BR| ESPN HD", "BR| SporTV HD"],
+    "1734": ["MX| Espn 2", "MX| Fox Sports 1", "MX| Fox Sports 2"],
+    "1735": ["ARG| ESPN+", "ARG| TNT Sports HD"],
     # kids
     "93": ["FR|CARTOON NETWORK HD", "FR|BOOMERANG HD", "FR|DISNEY CHANNEL HD",
            "FR|DISNEY JUNIOR HD", "FR|NICKELODEON HD", "FR|NICK JUNIOR HD",

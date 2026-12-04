@@ -1,99 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <tv generator-info-name="mibox-iptv">
-<channel id="I867.79027.schedulesdirect.org">
-		<display-name>Premier Sports 1</display-name>
-		<display-name>867 Premier Sports 1</display-name>
-		<display-name>867</display-name>
-		<display-name>Premier Sports 1 HD</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s79027_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I1236.17454.schedulesdirect.org">
-		<display-name>TLC</display-name>
-		<display-name>1236 TLC</display-name>
-		<display-name>1236</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s17454_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I115.19037.schedulesdirect.org">
-		<display-name>BBC News</display-name>
-		<display-name>115 BBC News</display-name>
-		<display-name>115</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s19037_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I360.16374.schedulesdirect.org">
-		<display-name>Fox News Channel</display-name>
-		<display-name>360 Fox News Channel</display-name>
-		<display-name>360</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s16374_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I380.17664.schedulesdirect.org">
-		<display-name>CNN International</display-name>
-		<display-name>380 CNN International</display-name>
-		<display-name>380</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s17664_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I241.11163.schedulesdirect.org">
-		<display-name>Paramount Network</display-name>
-		<display-name>241 Paramount Network</display-name>
-		<display-name>241</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s11163_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I1382.114980.schedulesdirect.org">
-		<display-name>WION</display-name>
-		<display-name>1382 WION</display-name>
-		<display-name>1382</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s114980_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I517.59373.schedulesdirect.org">
-		<display-name>MoreMax</display-name>
-		<display-name>517 MoreMax</display-name>
-		<display-name>517</display-name>
-		<display-name>Cinemax Hits</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG0029CKC8.png_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I1049.16234.schedulesdirect.org">
-		<display-name>Sky News</display-name>
-		<display-name>1049 Sky News</display-name>
-		<display-name>1049</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s16234_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I572.49141.schedulesdirect.org">
-		<display-name>MTV Live</display-name>
-		<display-name>572 MTV Live</display-name>
-		<display-name>572</display-name>
-		<display-name>MTVLIVE</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s49141_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I1137.31759.schedulesdirect.org">
-		<display-name>Sony Channel</display-name>
-		<display-name>1137 Sony Channel</display-name>
-		<display-name>1137</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s31759_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I254.10021.schedulesdirect.org">
-		<display-name>AMC</display-name>
-		<display-name>254 AMC</display-name>
-		<display-name>254</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s10021_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I1283.105269.schedulesdirect.org">
-		<display-name>TRT World</display-name>
-		<display-name>1283 TRT World</display-name>
-		<display-name>1283</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s105269_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I286.16617.schedulesdirect.org">
-		<display-name>Destination America</display-name>
-		<display-name>286 Destination America</display-name>
-		<display-name>286</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s16617_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I528.57569.schedulesdirect.org">
-		<display-name>Starz Comedy</display-name>
-		<display-name>528 Starz Comedy</display-name>
-		<display-name>528</display-name>
-		<display-name>Starz Comedy HD</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s57569_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
 <channel id="I1001.104327.schedulesdirect.org">
 		<display-name>Sky Sports Football</display-name>
 		<display-name>1001 Sky Sports Football</display-name>
@@ -108,17 +14,23 @@
 		<display-name>Discovery Turbo</display-name>
 		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s24284_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
 	</channel>
+<channel id="I1098.89362.schedulesdirect.org">
+		<display-name>Sky Sports Premier League</display-name>
+		<display-name>1098 Sky Sports Premier League</display-name>
+		<display-name>1098</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s89362_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I1283.105269.schedulesdirect.org">
+		<display-name>TRT World</display-name>
+		<display-name>1283 TRT World</display-name>
+		<display-name>1283</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s105269_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
 <channel id="I1140.116704.schedulesdirect.org">
 		<display-name>Sony Max</display-name>
 		<display-name>1140 Sony Max</display-name>
 		<display-name>1140</display-name>
 		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s116704_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I591.62496.schedulesdirect.org">
-		<display-name>Investigation Discovery</display-name>
-		<display-name>591 Investigation Discovery</display-name>
-		<display-name>591</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s62496_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
 	</channel>
 <channel id="I1093.100265.schedulesdirect.org">
 		<display-name>SKY Sports Mix</display-name>
@@ -126,6 +38,87 @@
 		<display-name>1093</display-name>
 		<display-name>Sky Sports Mix</display-name>
 		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s100265_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I1236.17454.schedulesdirect.org">
+		<display-name>TLC</display-name>
+		<display-name>1236 TLC</display-name>
+		<display-name>1236</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s17454_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I1049.16234.schedulesdirect.org">
+		<display-name>Sky News</display-name>
+		<display-name>1049 Sky News</display-name>
+		<display-name>1049</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s16234_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I591.62496.schedulesdirect.org">
+		<display-name>Investigation Discovery</display-name>
+		<display-name>591 Investigation Discovery</display-name>
+		<display-name>591</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s62496_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I572.49141.schedulesdirect.org">
+		<display-name>MTV Live</display-name>
+		<display-name>572 MTV Live</display-name>
+		<display-name>572</display-name>
+		<display-name>MTVLIVE</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s49141_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I380.17664.schedulesdirect.org">
+		<display-name>CNN International</display-name>
+		<display-name>380 CNN International</display-name>
+		<display-name>380</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s17664_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I1382.114980.schedulesdirect.org">
+		<display-name>WION</display-name>
+		<display-name>1382 WION</display-name>
+		<display-name>1382</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s114980_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I286.16617.schedulesdirect.org">
+		<display-name>Destination America</display-name>
+		<display-name>286 Destination America</display-name>
+		<display-name>286</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s16617_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I867.79027.schedulesdirect.org">
+		<display-name>Premier Sports 1</display-name>
+		<display-name>867 Premier Sports 1</display-name>
+		<display-name>867</display-name>
+		<display-name>Premier Sports 1 HD</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s79027_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I254.10021.schedulesdirect.org">
+		<display-name>AMC</display-name>
+		<display-name>254 AMC</display-name>
+		<display-name>254</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s10021_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I360.16374.schedulesdirect.org">
+		<display-name>Fox News Channel</display-name>
+		<display-name>360 Fox News Channel</display-name>
+		<display-name>360</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s16374_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I115.19037.schedulesdirect.org">
+		<display-name>BBC News</display-name>
+		<display-name>115 BBC News</display-name>
+		<display-name>115</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s19037_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I517.59373.schedulesdirect.org">
+		<display-name>MoreMax</display-name>
+		<display-name>517 MoreMax</display-name>
+		<display-name>517</display-name>
+		<display-name>Cinemax Hits</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG0029CKC8.png_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I241.11163.schedulesdirect.org">
+		<display-name>Paramount Network</display-name>
+		<display-name>241 Paramount Network</display-name>
+		<display-name>241</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s11163_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
 	</channel>
 <channel id="I236.10989.schedulesdirect.org">
 		<display-name>E!</display-name>
@@ -141,17 +134,37 @@
 		<display-name>Cinemax Classics</display-name>
 		<icon src="https://logos.json.schedulesdirect.org/stationLogos/GNLZZGG0029CRES.png_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
 	</channel>
-<channel id="I561.121657.schedulesdirect.org">
-		<display-name>History Hit</display-name>
-		<display-name>561 History Hit</display-name>
-		<display-name>561</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s121657_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+<channel id="I528.57569.schedulesdirect.org">
+		<display-name>Starz Comedy</display-name>
+		<display-name>528 Starz Comedy</display-name>
+		<display-name>528</display-name>
+		<display-name>Starz Comedy HD</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s57569_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I1137.31759.schedulesdirect.org">
+		<display-name>Sony Channel</display-name>
+		<display-name>1137 Sony Channel</display-name>
+		<display-name>1137</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s31759_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
 	</channel>
 <channel id="I62.20707.schedulesdirect.org">
 		<display-name>Animal Planet</display-name>
 		<display-name>62 Animal Planet</display-name>
 		<display-name>62</display-name>
 		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s20707_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I561.121657.schedulesdirect.org">
+		<display-name>History Hit</display-name>
+		<display-name>561 History Hit</display-name>
+		<display-name>561</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s121657_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
+	</channel>
+<channel id="I244.11097.schedulesdirect.org">
+		<display-name>Syfy</display-name>
+		<display-name>244 Syfy</display-name>
+		<display-name>244</display-name>
+		<display-name>SYFY</display-name>
+		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s11097_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
 	</channel>
 <channel id="I764.17447.schedulesdirect.org">
 		<display-name>MTVE</display-name>
@@ -166,19 +179,6 @@
 		<display-name>1000</display-name>
 		<display-name>Sky Sports Main Event HD</display-name>
 		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s49609_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I244.11097.schedulesdirect.org">
-		<display-name>Syfy</display-name>
-		<display-name>244 Syfy</display-name>
-		<display-name>244</display-name>
-		<display-name>SYFY</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s11097_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
-	</channel>
-<channel id="I1098.89362.schedulesdirect.org">
-		<display-name>Sky Sports Premier League</display-name>
-		<display-name>1098 Sky Sports Premier League</display-name>
-		<display-name>1098</display-name>
-		<icon src="https://logos.json.schedulesdirect.org/stationLogos/s89362_dark_360w_270h.png?v=19af3dedb6175a15852f" width="360" height="270" />
 	</channel>
 <channel id="TNT.Sports.1.HD.uk">
     <icon src="https://tv.assets.pressassociation.io/f55b110f-8046-5273-a249-badfe915e918.png" />

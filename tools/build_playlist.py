@@ -47,6 +47,8 @@ EXTRA = "Sport / Motorsport & Extra"
 USASIA = "Sport / US & Asia"
 NACAN = "Sport / North America"
 AUS = "Sport / Australia"
+AMER = "Sport / Americas"
+AFR = "Sport / Africa"
 ITESP = "Football / Italy & Spain"
 WORLDNEWS = "News / World"
 KIDS = "Kids & Family"
@@ -110,8 +112,24 @@ def classify(core, cat, family):
             return "Racing UK", UKCLUB
         if low.startswith("freesports"):
             return "FreeSports", UKCLUB
+    # ---- Argentina (runs before the AR| Arabic block, "ARG" also starts with "AR")
+    if cat.startswith("ARG"):
+        low = re.sub(r"^arg\|\s*", "", low)
+        if re.match(r"espn", low):
+            n = "ESPN+" if "+" in low else "ESPN" + (
+                (" " + re.sub(r"\D", "", low)) if re.search(r"\d", low) else "")
+            return f"{n} (AR)", AMER
+        for a, b, g in (("tyc sports", "Tyc Sports (AR)", AMER), ("tnt sports", "TNT Sports (AR)", AMER),
+                        ("fox sports", "Fox Sports (AR)", AMER), ("tv publica", "TV Pública (AR)", AMER),
+                        ("c5n", "C5N (AR)", WORLDNEWS), ("tn hd", "TN (AR)", WORLDNEWS)):
+            if low.startswith(a):
+                return b, g
     # ---- beIN (Arabic / English) + Arabic news
     if cat.startswith("AR"):
+        if "documentary" in cat.lower() and "jazeera" in low:
+            n = re.sub(r"^ar\|\s*", "", c, flags=re.I)
+            n = re.sub(r"\b(FHD|HD|SD)\b", "", n).strip().title()
+            return f"{n} (AR)", DOCS
         if " News" not in cat and "ARABIC NEWS" in cat.upper():
             n = re.sub(r"^ar\|\s*", "", c, flags=re.I)
             n = re.sub(r"\b(FHD|HD|SD)\b", "", n).strip().title()
@@ -133,6 +151,8 @@ def classify(core, cat, family):
             return "beIN Sports AFC", BEIN
     # ---- Italy
     if cat.startswith("IT"):
+        if low.startswith("sky sport calcio"):
+            return "Sky Calcio (IT)", EURO
         if "calcio" in low or "football" in low or "arena" in low or "max" in low:
             m = re.match(r"sky\s*sport\s*(calcio|football|arena|max)?", low)
             tail = (m.group(1) or "").title() if m else ""
@@ -238,8 +258,17 @@ def classify(core, cat, family):
         m = re.match(r"bein sports (\d)", low)
         if m:
             return f"beIN Sports {m.group(1)} (AU)", EURO
+        for a, b, g in (("channel 7", "Channel 7 (AU)", AUS), ("channel 9", "Channel 9 (AU)", AUS),
+                        ("channel 10", "Channel 10 (AU)", AUS), ("abc one", "ABC (AU)", AUS),
+                        ("abc me", "ABC ME (AU)", KIDS), ("sbs", "SBS (AU)", AUS),
+                        ("nitv", "NITV (AU)", AUS), ("sky news extra", "Sky News Extra (AU)", WORLDNEWS),
+                        ("fuel", "Fuel (AU)", EXTRA), ("outdoor", "Outdoor (AU)", EXTRA),
+                        ("pac 12", "Pac-12 (AU)", AUS), ("acc tv", "ACC TV (AU)", AUS)):
+            if low.startswith(a):
+                return b, g
     # ---- Canada
     if cat.startswith("CA"):
+        low = re.sub(r"^ca-vip\|\s*", "", low)
         m = re.match(r"tsn (\d)", low)
         if m:
             return f"TSN {m.group(1)} (CA)", NACAN
@@ -254,6 +283,39 @@ def classify(core, cat, family):
             return "NHL Network (CA)", NACAN
         if "golf channel" in low:
             return "Golf Channel (CA)", NACAN
+        if "al jazeera" in low:
+            return "Al Jazeera English", WORLDNEWS
+    # ---- South Africa (DSTV) & Africa (runs before the ZA|/AF| generic fallbacks)
+    if cat.startswith("ZA") or cat.startswith("AF"):
+        m = re.match(r"(?:dstv\||\|af\|\s*)\s*supersport\s*(.+)", low, re.I)
+        if m:
+            tag = re.sub(r"\s*(FHD|HD|SD)$", "", (m.group(1) or "").strip(), flags=re.I)
+            tag = tag.title()
+            return f"SuperSport {tag} ({'ZA' if cat.startswith('ZA') else 'AF'})", AFR
+        if "espn 2" in low or "espn 2" in low.replace("espen", "espn"):
+            return "ESPN 2 (ZA)", AFR
+        if "espn" in low:
+            return "ESPN (ZA)", AFR
+        for a, b in (("al jazeera", "Al Jazeera English"), ("africa news", "Africa News (ZA)")):
+            if a in low:
+                return b, WORLDNEWS
+    # ---- Brazil / Mexico / Latin America
+    if cat.startswith("BR") or cat.startswith("MX") or cat.startswith("LA"):
+        if "espn" in low:
+            n = "ESPN " + re.sub(r"\D", "", low.split("espn")[1]) if re.search(r"espn\s*\d", low) else "ESPN"
+            return f"{n.strip()} ({'BR' if cat.startswith('BR') else 'MX' if cat.startswith('MX') else 'LatAm'})", AMER
+        if "fox sports" in low:
+            n = "Fox Sports " + re.sub(r"\D", "", low.split("fox sports")[1])
+            return f"{n.strip()} ({'MX' if cat.startswith('MX') else 'LatAm'})", AMER
+        for a, b, g in (("sportv", "SporTV (BR)", AMER), ("band sports", "Band Sports (BR)", AMER),
+                        ("canal del futbol", "Canal del Fútbol (EC)", AMER),
+                        ("movistar deportes", "Movistar Deportes (LatAm)", AMER),
+                        ("amx noticias", "AMX Noticias (MX)", WORLDNEWS),
+                        ("globo news", "Globo News (BR)", WORLDNEWS),
+                        ("band news", "Band News (BR)", WORLDNEWS),
+                        ("dw español", "DW Español (MX)", WORLDNEWS)):
+            if low.startswith(a):
+                return b, g
     # ---- France
     if cat.startswith("FR"):
         if "ENFANTS" in cat.upper():
@@ -356,7 +418,7 @@ def doc_name(core, cat):
     n = n.replace("Planete+", "Planète+").replace("National Geographic", "Nat Geo")
     return f"{n}{tag}", DOCS
 
-GROUP_ORDER = [UKFOOT, UKCLUB, BEIN, EURO, ITESP, EXTRA, USASIA, NACAN, AUS, KIDS, WORLDNEWS, DOCS, DOCSUS]
+GROUP_ORDER = [UKFOOT, UKCLUB, BEIN, EURO, ITESP, EXTRA, USASIA, NACAN, AMER, AFR, AUS, KIDS, WORLDNEWS, DOCS, DOCSUS]
 
 def quality(r):
     """Rank a working stream: 1080p beats 4K (lighter on a Mi Box), then bitrate."""

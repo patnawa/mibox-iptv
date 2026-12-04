@@ -149,6 +149,8 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47987
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172706
 #EXTINF:-1 tvg-name="Eurosport 2 (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Sport / Motorsport & Extra",Eurosport 2 (NL)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172707
+#EXTINF:-1 tvg-name="Outdoor (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Sport / Motorsport & Extra",Outdoor (AU)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165279
 #EXTINF:-1 tvg-name="Sky Sport MotoGP (IT)" group-title="Sport / Motorsport & Extra",Sky Sport MotoGP (IT)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/253939
 #EXTINF:-1 tvg-name="Sky Sport NBA (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Sport / Motorsport & Extra",Sky Sport NBA (IT)
@@ -175,10 +177,30 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250293
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250276
 #EXTINF:-1 tvg-name="Fox Sports 2 (US)" group-title="Sport / North America",Fox Sports 2 (US)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250302
+#EXTINF:-1 tvg-name="NBA TV (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",NBA TV (CA)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175780
 #EXTINF:-1 tvg-name="TSN 2 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 2 (CA)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175763
 #EXTINF:-1 tvg-name="TSN 5 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 5 (CA)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175766
+#EXTINF:-1 tvg-name="ESPN (AR)" group-title="Sport / Americas",ESPN (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165356
+#EXTINF:-1 tvg-name="ESPN (BR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Brazil.png" group-title="Sport / Americas",ESPN (BR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/169410
+#EXTINF:-1 tvg-name="ESPN 2 (MX)" group-title="Sport / Americas",ESPN 2 (MX)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165408
+#EXTINF:-1 tvg-name="Fox Sports 1 (MX)" group-title="Sport / Americas",Fox Sports 1 (MX)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165453
+#EXTINF:-1 tvg-name="Fox Sports 2 (MX)" group-title="Sport / Americas",Fox Sports 2 (MX)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165454
+#EXTINF:-1 tvg-name="SporTV (BR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Brazil.png" group-title="Sport / Americas",SporTV (BR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/169469
+#EXTINF:-1 tvg-name="TNT Sports (AR)" group-title="Sport / Americas",TNT Sports (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165367
+#EXTINF:-1 tvg-name="NITV (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Sport / Australia",NITV (AU)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165284
+#EXTINF:-1 tvg-name="SBS (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Sport / Australia",SBS (AU)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165280
 #EXTINF:-1 tvg-name="Canal J (FR)" tvg-logo="http://www8.0zz0.com/2017/07/26/05/409112610.jpg" group-title="Kids & Family",Canal J (FR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5913
 #EXTINF:-1 tvg-name="Cartoon Network (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcRUyZ-CI2-ZYgF3L6OtyThj7nAxC8FgAHk9DVV97NzPXm5IrP9BThArY7-E" group-title="Kids & Family",Cartoon Network (FR)
@@ -201,6 +223,12 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5836
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/72341
 #EXTINF:-1 tvg-name="Al Hadath (AR)" tvg-logo="https://www4.0zz0.com/2020/04/18/21/134137150.png" group-title="News / World",Al Hadath (AR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/72343
+#EXTINF:-1 tvg-name="Al Jazeera Arabic (AR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfyXT2noimKLPI1Uca3qpnBT3f46GQvT1ltbi3qZJpafePVeJdw56M4b_U" group-title="News / World",Al Jazeera Arabic (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/28069
+#EXTINF:-1 tvg-name="Al Jazeera English" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="News / World",Al Jazeera English
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175859
+#EXTINF:-1 tvg-name="Al Jazeera Mubasher (AR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS18zsZ3cyiLZxQ5xnZXL3BsK-phIeXYeekkslsFmNCLOwJa6xtt9QiZA" group-title="News / World",Al Jazeera Mubasher (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/28061
 #EXTINF:-1 tvg-name="Al Mayadeen (AR)" tvg-logo="https://www9.0zz0.com/2020/04/18/22/211575414.jpg" group-title="News / World",Al Mayadeen (AR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/28067
 #EXTINF:-1 tvg-name="BBC Arabic (AR)" tvg-logo="https://www8.0zz0.com/2020/04/18/21/421059560.png" group-title="News / World",BBC Arabic (AR)
@@ -223,6 +251,8 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/74442
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/74439
 #EXTINF:-1 tvg-name="TV5MONDE INFO (FR)" tvg-logo="https://pbs.twimg.com/profile_images/649226291506475008/bhxaORhF_400x400.png" group-title="News / World",TV5MONDE INFO (FR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/101907
+#EXTINF:-1 tvg-name="Al Jazeera Documentary (AR)" tvg-logo="http://picons.atlaspro.to/picons/PICONS-BOUQUET-ARABIC/ALJAZEERAWATA.png" group-title="Documentaries",Al Jazeera Documentary (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/147532
 #EXTINF:-1 tvg-name="Animal (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Documentaries",Animal (NL)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172685
 #EXTINF:-1 tvg-id="I62.20707.schedulesdirect.org" tvg-name="Animal Planet (UK)" group-title="Documentaries",Animal Planet (UK)

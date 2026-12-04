@@ -1,13 +1,16 @@
 # Channel map — 2026-12-03 rebuild
 
-272 channels. The football, sport and documentary groups are now built from a
+287 channels. The football, sport and documentary groups are now built from a
 premium Xtream panel (Sky/TNT/beIN/Sky Calcio/Bundesliga/Sport TV/DAZN…) and
 every one of them was pulled from the Mi Box itself before being written in.
 
-A later stability audit added 31 channels from the previously uncovered US,
-Canada, Italy, Spain, Arabic/French news and kids catalogues — each one accepted
-only after answering **three separate probe passes** and then pulling real video
-on the box. See `tools/stability.py`.
+Two further audits widened the list. The first added 31 channels from the
+previously uncovered US, Canada, Italy, Spain, Arabic/French news and kids
+catalogues. The second hunted working alternates for valuable dead feeds and
+opened LatAm, Africa and Australia. Every channel is accepted only after three
+separate probe passes **and** a pull from the box; the riskiest ones (external
+DNS, H.265, MPEG-2) are then opened in the app and confirmed decoding. See
+`tools/stability.py`, `tools/hunt.py`.
 
 ## Groups
 
@@ -19,10 +22,12 @@ on the box. See `tools/stability.py`.
 | Football / Europe | 43 | Sport TV 1-5 + DAZN (PT), ESPN 1-4 + Ziggo (NL), Fox Sports 501-507 (AU), Sky Sport Bundesliga 1-4 + Sky Sport 1/2/Premier League/Top Event (DE), Movistar LaLiga + GOL TV (ES), RMC Sport 1-2 + Canal+ Sport (FR), Sky Sport Uno (IT), Tivibu Spor + S Sport (TR) |
 | Football / Italy & Spain | 4 | Sky Sport Arena (IT), #VAMOS + Movistar Deportes (ES), DAZN Sports 1 (ES) |
 | Sport / Motorsport & Extra | 12 | Sky Sports F1/Cricket/Golf/Tennis/Racing, Sky Sport MotoGP/NBA/Tennis (IT), Eurosport (NL), Sportdigital (DE) |
-| Sport / US & Asia | 2 | Fox Sports 1, beIN XTRA |
-| Sport / North America | 4 | ESPN U, Fox Sports 2 (US); TSN 2 + TSN 5 (CA) |
+| Sport / US & Asia | 2 | Fox Sports 1 (US), beIN XTRA |
+| Sport / North America | 5 | ESPN U, Fox Sports 2 (US); TSN 2, TSN 5, NBA TV (CA) |
+| Sport / Australia | 2 | SBS, NITV (ABC/Channel 9/10/Sky News/Fuel/Outdoor/Pac-12 are dead) |
 | Kids & Family | 9 | Cartoon Network, Boomerang, Disney/Disney Junior, Nickelodeon, Nick Jr, Teletoon+, Canal J, Gulli, Piwi (FR) |
-| News / World | 13 | Al Jazeera/Arabiya/Hadath/Mayadeen, BBC Arabic, DW Arabic, France 24 + Arabic, BFM, CNews, LCI, i24, TV5Monde, Euronews |
+| News / World | 16 | Al Jazeera Arabic/Mubasher/English, Al Arabiya, Al Hadath, Al Mayadeen, BBC Arabic, DW Arabic, France 24 + Arabic, BFM, CNews, LCI, i24, TV5Monde, Euronews, C5N, TN |
+| Sport / Americas | 7 | ESPN + ESPN 2 + ESPN+ (AR), ESPN + SporTV (BR), ESPN 2 + Fox Sports 1/2 (MX), TNT Sports (AR) |
 | Documentaries | 55 | Discovery Channel/Science/Turbo/History (UK), Nat Geo + Wild, Animal Planet, Crime & Investigation, History Hit, DMAX, Quest Red, plus Planète/Histoire/Nat Geo (FR), History/Love Nature/Animal Planet (NL) |
 | Documentaries (US) | 18 | Discovery, History, Nat Geo + Wild, Science, ID, TLC, Military Heroes, MagellanTV, Destination America, Curiosity |
 
@@ -56,8 +61,21 @@ Panel quirks worth knowing:
   still fail (`no video parsed`), so Sky Calcio 1-7, DAZN LaLiga (FR) and
   STAR/SONY (IN) are not in the list. Sky Sport Arena (IT) does work and is carried.
 * US/Canadian sport is mostly audio-only or dead: ESPN, ESPN2, NBA TV, NFL Network,
-  NHL Network and all Sportsnet feeds answer but deliver no video. ESPN U, Fox
-  Sports 2, TSN 2 and TSN 5 are the working exceptions.
+  NHL Network and all Sportsnet feeds answer but deliver no video — on the US and
+  CA edges alike (`CA-VIP` included). ESPN U, Fox Sports 2, TSN 2, TSN 5 and
+  **NBA TV (CA)** are the working exceptions. The CA edge itself is healthy: NBA TV
+  pulled 10 MB from the box, so the dead ids are the fault, not the host.
+* ESPN does work through cheaper regional edges: BR, MX and AR each carry it at
+  2-5 Mbps 1080p, and those are now in the list under `Sport / Americas`.
+* Africa is a dead end for now: all SuperSport feeds (`|AF|` 1-10 and the DSTV
+  SuperSport bouquet) and both DSTV ESPN feeds failed 3/3.
+* Italy: the whole `253xxx` Calcio family (Sky Sport Calcio FHD, Sky Calcio 1-7
+  FHD/HD) is dead; only the older `172193` Sky Sport Arena id plays.
+* Australia is half-dead: SBS and NITV work, while ABC, Channel 9/10, Sky News
+  Extra, Fuel, Outdoor, Pac-12 and ACC fail.
+* Two Al Jazeera feeds (`getaj.net`) 302 to an external HTTPS host. The box's
+  static curl reports 000 on them because it has no resolver, but the app plays
+  them fine — so verify external-host channels in the app, not with box curl.
 
 ## Refresh
 

@@ -465,3 +465,48 @@ What the data says about the "other" catalogues:
 
 Also fixed `tools/box_report.py` — it split on `|`, so channel names containing a
 pipe were reported dead even when the box pulled 20 MB from them.
+
+## 2026-12-04 (later) — alternates for dead favourites; LatAm/Africa/AU breadth
+
+Second pass, same 3-pass gate plus a box pull, plus an app decode check for the
+risky ones.
+
+New tool `tools/hunt.py` builds two candidate sets:
+
+* `hunt.py alternates` — other feeds of valuable dead/absent channels across every
+  catalogue: ESPN and ESPN2, NBA TV, NFL Network, Sportsnet, Sky Calcio.
+* `hunt.py variety` — deliberate breadth: Al Jazeera (AR/EN/Doc/Mubasher),
+  SuperSport, Australia, Argentina/Brazil/Mexico/LatAm.
+
+71 candidates, three passes each. 16 reached 3/3, 15 were merged:
+Al Jazeera Mubasher/Arabic/English/Documentary, NBA TV (CA), NITV and SBS (AU),
+ESPN (BR/AR/MX), ESPN 2 (MX), ESPN+ (AR), SporTV (BR), Fox Sports 1/2 (MX),
+TNT Sports (AR). The Al Jazeera Arabic HD 720p duplicate was dropped because the
+1080p FHD feed won.
+
+On the box: 12 strong, 1 weak (SporTV), 3 dead-on-curl. Two of those three are
+the `getaj.net` Al Jazeera feeds — the box's static curl has no resolver, so it
+returns 000 on any external hostname while the app plays them fine. Confirmed in
+the app: Al Jazeera Arabic FHD, Al Jazeera Documentary and Fox Sports 1 (MPEG-2)
+all opened a real decoder (1920x1080, and 1280x720 for the MPEG-2 stream) with
+audio `state:started`. 287 channels.
+
+Wired in so it self-maintains: every accepted core was added to the
+`tools/select_stable.py` WANT tables, and `refresh.sh` already re-probes the whole
+current playlist through `m3u_to_cands.py`, so a channel that dies is dropped and
+a sibling core is proposed in its place.
+
+What the probe data says about the new areas:
+
+* Brazil/Mexico/Argentina carry ESPN at 2-5 Mbps 1080p — cheap but real. Mexico's
+  Fox Sports 1/2 are MPEG-2 720p and decode fine on the box.
+* NBA TV works on the Canadian id (175780, 10 MB pulled on the box); the US id is
+  dead. That is the one US sport favourite recovered.
+* Every SuperSport feed (`|AF|` 1-10, DSTV SuperSport bouquet) and both DSTV ESPN
+  feeds are dead 0/3. Africa stays out of the list.
+* Every `253xxx` Sky Calcio feed (Sky Sport Calcio FHD, Sky Calcio 1-7 FHD/HD) is
+  dead; the older Sky Sport Arena id remains the only Italian sport feed.
+* All Sportsnet feeds, both NFL Network feeds, CA Sportsnet PPV/World/News and
+  CA NFL Network fail. CA TSN 1/3 also fail.
+* Australia: SBS and NITV work; ABC, Channel 9/10, Sky News Extra, Fuel, Outdoor,
+  Pac-12, ACC, Channel 7 (already carried) fail.
