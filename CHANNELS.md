@@ -1,8 +1,13 @@
 # Channel map — 2026-12-03 rebuild
 
-241 channels. The football, sport and documentary groups are now built from a
+272 channels. The football, sport and documentary groups are now built from a
 premium Xtream panel (Sky/TNT/beIN/Sky Calcio/Bundesliga/Sport TV/DAZN…) and
 every one of them was pulled from the Mi Box itself before being written in.
+
+A later stability audit added 31 channels from the previously uncovered US,
+Canada, Italy, Spain, Arabic/French news and kids catalogues — each one accepted
+only after answering **three separate probe passes** and then pulling real video
+on the box. See `tools/stability.py`.
 
 ## Groups
 
@@ -11,9 +16,13 @@ every one of them was pulled from the Mi Box itself before being written in.
 | Football / UK — Sky & TNT | 15 | Sky Sports Main Event (HD feed, the 4K one is 28 Mbps and buys nothing), Football, Premier League, Action, Mix, Plus, News; TNT Sports 1-4 |
 | Football / UK — Club & Free | 3 | LFC TV, Premier Sports 1, Racing UK |
 | Football / beIN Sports | 20 | beIN 1-9 (Arabic), beIN 1-2 English, beIN FR 1-3, beIN TR 1-5 |
-| Football / Europe | 44 | Sport TV 1-5 + DAZN (PT), ESPN 1-4 + Ziggo (NL), Fox Sports 501-507 (AU), Sky Sport Bundesliga 1-4 + Sky Sport 1/2/Premier League/Top Event (DE), Movistar LaLiga + GOL TV (ES), RMC Sport 1-2 + Canal+ Sport (FR), Sky Sport Uno (IT), Tivibu Spor + S Sport (TR) |
+| Football / Europe | 43 | Sport TV 1-5 + DAZN (PT), ESPN 1-4 + Ziggo (NL), Fox Sports 501-507 (AU), Sky Sport Bundesliga 1-4 + Sky Sport 1/2/Premier League/Top Event (DE), Movistar LaLiga + GOL TV (ES), RMC Sport 1-2 + Canal+ Sport (FR), Sky Sport Uno (IT), Tivibu Spor + S Sport (TR) |
+| Football / Italy & Spain | 4 | Sky Sport Arena (IT), #VAMOS + Movistar Deportes (ES), DAZN Sports 1 (ES) |
 | Sport / Motorsport & Extra | 12 | Sky Sports F1/Cricket/Golf/Tennis/Racing, Sky Sport MotoGP/NBA/Tennis (IT), Eurosport (NL), Sportdigital (DE) |
 | Sport / US & Asia | 2 | Fox Sports 1, beIN XTRA |
+| Sport / North America | 4 | ESPN U, Fox Sports 2 (US); TSN 2 + TSN 5 (CA) |
+| Kids & Family | 9 | Cartoon Network, Boomerang, Disney/Disney Junior, Nickelodeon, Nick Jr, Teletoon+, Canal J, Gulli, Piwi (FR) |
+| News / World | 13 | Al Jazeera/Arabiya/Hadath/Mayadeen, BBC Arabic, DW Arabic, France 24 + Arabic, BFM, CNews, LCI, i24, TV5Monde, Euronews |
 | Documentaries | 55 | Discovery Channel/Science/Turbo/History (UK), Nat Geo + Wild, Animal Planet, Crime & Investigation, History Hit, DMAX, Quest Red, plus Planète/Histoire/Nat Geo (FR), History/Love Nature/Animal Planet (NL) |
 | Documentaries (US) | 18 | Discovery, History, Nat Geo + Wild, Science, ID, TLC, Military Heroes, MagellanTV, Destination America, Curiosity |
 
@@ -43,9 +52,12 @@ Panel quirks worth knowing:
   opened exactly once. `tools/probe.py` does that.
 * Edges often close the socket after a few MB. Players reconnect seamlessly; the
   verifier treats "bytes delivered" as the verdict, not "connection kept".
-* The India edge (192.142.31.30) and the Italian Sport/Calcio edge are dead from
-  here, so Sky Calcio 1-7, DAZN LaLiga (FR), ESPN (AU) and STAR/SONY (IN) are
-  not in the list even though the panel lists them.
+* The India edge (192.142.31.30) is dead from here, and most Italian Calcio feeds
+  still fail (`no video parsed`), so Sky Calcio 1-7, DAZN LaLiga (FR) and
+  STAR/SONY (IN) are not in the list. Sky Sport Arena (IT) does work and is carried.
+* US/Canadian sport is mostly audio-only or dead: ESPN, ESPN2, NBA TV, NFL Network,
+  NHL Network and all Sportsnet feeds answer but deliver no video. ESPN U, Fox
+  Sports 2, TSN 2 and TSN 5 are the working exceptions.
 
 ## Refresh
 

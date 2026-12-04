@@ -431,3 +431,37 @@ Things learned while measuring:
 * 5 GHz RSSI here is −73 (worse than 2.4's −57). It works, but a USB-Ethernet
   adapter (drivers `asix`, `ax88179`, `r8152`, `smsc95xx` are in the kernel,
   `EthernetTracker` uses `eth\d`) is the durable answer if 5 GHz turns flaky.
+
+## 2026-12-04 — stability audit; 31 vetted channels added across new catalogues
+
+The question was how to raise quality and variety with *stable* channels. A single
+probe is not evidence: the panel hands out single-use edge tokens and flapping
+origins pass once. So acceptance now requires repeatability.
+
+New tooling:
+
+* `tools/select_stable.py` — proposes channels only from catalogue areas the
+  playlist lacks (US, Canada, Australia, Italy/Spain depth, Arabic/French news,
+  kids), de-duplicated against the current list. It now runs inside `refresh.sh`,
+  so the extra set is re-probed every refresh and dies out on its own.
+* `tools/stability.py` — probes every candidate in **three time-separated passes**
+  and ranks by pass rate; only 3/3 is accepted.
+* `tools/merge_audited.py` — merges accepted rows sorted into their groups.
+
+Result of the first audit: 66 candidates, 33 passed 3/3, 31 were added (2 were
+duplicate names). On the box every single one of the 31 pulled real video —
+32 strong, 1 weak, 0 dead — so 272 channels now.
+
+What the data says about the "other" catalogues:
+
+* ES is rich and fast: #VAMOS 26 Mbps, DAZN Sports 1 20 Mbps, both 1080p.
+* Arabic/French news is reliable: Al Hadath, Al Arabiya, France 24 Arabic all
+  1080p; BBC Arabic/DW/Euronews 720p.
+* Kids (FR) is solid, 720p, 9 channels.
+* US/Canada is mostly broken: ESPN, ESPN2, NBA TV, NFL Network, NHL Network,
+  ESPN News, Tennis Channel, all Sportsnet feeds answer but return no video.
+  Only ESPN U, Fox Sports 2, TSN 2 and TSN 5 carry video and were kept.
+* Italy: only Sky Sport Arena plays; the Calcio/Football/Max/24 feeds fail.
+
+Also fixed `tools/box_report.py` — it split on `|`, so channel names containing a
+pipe were reported dead even when the box pulled 20 MB from them.

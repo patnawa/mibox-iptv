@@ -6,10 +6,11 @@ from collections import Counter
 path = sys.argv[1] if len(sys.argv) > 1 else "/tmp/boxverify_out.txt"
 ok, weak, dead = [], [], []
 for line in open(path, encoding="utf-8", errors="replace"):
-    parts = line.strip().split("|")
-    if len(parts) < 2:
+    line = line.rstrip("\n")
+    if "|" not in line:
         continue
-    name = parts[0]
+    name, rest = line.rsplit("|", 1)      # names may contain "|"
+    parts = [name, rest]
     fields = parts[1].split()
     if len(fields) < 3:
         dead.append((name, parts[1]))

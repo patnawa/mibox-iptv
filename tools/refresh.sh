@@ -14,9 +14,14 @@ python3 tools/portal_pull.py tools/portal_catalog.json | tail -1 | tee -a "$LOG"
 say "2/6 selecting premium sport/doc candidates"
 python3 tools/portal_select.py /tmp/portal/portal_cands.json | head -1 | tee -a "$LOG"
 
+say "2b adding uncovered catalogue areas (US/CA/AU sport, IT/ES depth, news, kids)"
+python3 tools/select_stable.py /tmp/portal/extra_cands.json | head -1 | tee -a "$LOG"
+
 say "3/6 probing panel candidates (single connection: jobs=1)"
 python3 tools/probe.py /tmp/portal/portal_cands.json /tmp/portal/portal_results.json --secs 8 --jobs 1
 python3 tools/probe.py /tmp/portal/portal_cands.json /tmp/portal/portal_results.json --secs 8 --jobs 1 --retry-failed
+python3 tools/probe.py /tmp/portal/extra_cands.json /tmp/portal/extra_results.json --secs 8 --jobs 1
+python3 tools/probe.py /tmp/portal/extra_cands.json /tmp/portal/extra_results.json --secs 8 --jobs 1 --retry-failed
 
 say "3b retrying dead channels on their other feeds"
 python3 tools/variants.py /tmp/portal/variant_cands.json
@@ -31,9 +36,10 @@ say "4/6 merging results"
 python3 - <<'PY'
 import json
 a=json.load(open('/tmp/portal/portal_cands.json')); ra=json.load(open('/tmp/portal/portal_results.json'))
+x=json.load(open('/tmp/portal/extra_cands.json')); rx=json.load(open('/tmp/portal/extra_results.json'))
 b=json.load(open('/tmp/portal/variant_cands.json')); rb=json.load(open('/tmp/portal/variant_results.json'))
-json.dump(a+b, open('/tmp/portal/all_cands.json','w')); json.dump(ra+rb, open('/tmp/portal/all_results.json','w'))
-print('merged', len(a+b))
+json.dump(a+x+b, open('/tmp/portal/all_cands.json','w')); json.dump(ra+rx+rb, open('/tmp/portal/all_results.json','w'))
+print('merged', len(a+x+b))
 PY
 
 say "5/6 building the playlist"

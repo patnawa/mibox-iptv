@@ -4,7 +4,7 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237524
 #EXTINF:-1 tvg-id="I1001.104327.schedulesdirect.org" tvg-name="Sky Sports Football" group-title="Football / UK — Sky & TNT",Sky Sports Football
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237521
 #EXTINF:-1 tvg-id="I1000.49609.schedulesdirect.org" tvg-name="Sky Sports Main Event" group-title="Football / UK — Sky & TNT",Sky Sports Main Event
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237519
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237518
 #EXTINF:-1 tvg-id="I1093.100265.schedulesdirect.org" tvg-name="Sky Sports Mix" group-title="Football / UK — Sky & TNT",Sky Sports Mix
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237522
 #EXTINF:-1 tvg-name="Sky Sports News" group-title="Football / UK — Sky & TNT",Sky Sports News
@@ -49,6 +49,20 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7269
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7268
 #EXTINF:-1 tvg-name="beIN Sports 9" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%207%20FHD.png" group-title="Football / beIN Sports",beIN Sports 9
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7267
+#EXTINF:-1 tvg-name="beIN Sports 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/BEIN%20FR1.png" group-title="Football / Europe",beIN Sports 1 (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/77904
+#EXTINF:-1 tvg-name="beIN Sports 1 (TR)" group-title="Football / Europe",beIN Sports 1 (TR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227563
+#EXTINF:-1 tvg-name="beIN Sports 2 (FR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE3x1U-tK-KvjSuYKEXVbjkVqz5KvyWYCmCoAQWn-BXvlRaWRrri_BWw" group-title="Football / Europe",beIN Sports 2 (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/6430
+#EXTINF:-1 tvg-name="beIN Sports 3 (FR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZy9nXU25imiZehFrMlK6bKKjrtltm_zaLbOZU8BlICUYbrXApveHNkWyc" group-title="Football / Europe",beIN Sports 3 (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/6429
+#EXTINF:-1 tvg-name="beIN Sports 3 (TR)" group-title="Football / Europe",beIN Sports 3 (TR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227567
+#EXTINF:-1 tvg-name="beIN Sports 4 (TR)" group-title="Football / Europe",beIN Sports 4 (TR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227569
+#EXTINF:-1 tvg-name="beIN Sports 5 (TR)" group-title="Football / Europe",beIN Sports 5 (TR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227578
 #EXTINF:-1 tvg-name="Canal+ Sport (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/CANAL+SPORT.png" group-title="Football / Europe",Canal+ Sport (FR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47969
 #EXTINF:-1 tvg-name="DAZN 1 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",DAZN 1 (PT)
@@ -81,6 +95,8 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165318
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179916
 #EXTINF:-1 tvg-name="LaLiga TV Bar (ES)" tvg-logo="http://showflix.art:5890/images/29404eef4f49bd614e74aa4e27aa363c.png" group-title="Football / Europe",LaLiga TV Bar (ES)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179937
+#EXTINF:-1 tvg-name="Movistar LaLiga (ES)" tvg-logo="http://showflix.art:5890/images/1f0cd502410df52ebf22f93172fda512.png" group-title="Football / Europe",Movistar LaLiga (ES)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179939
 #EXTINF:-1 tvg-name="RMC Sport 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/RMC%20SPORT1.png" group-title="Football / Europe",RMC Sport 1 (FR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/48019
 #EXTINF:-1 tvg-name="RMC Sport 2 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/RMC%20SPORT2%20HD.png" group-title="Football / Europe",RMC Sport 2 (FR)
@@ -119,20 +135,14 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227583
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172700
 #EXTINF:-1 tvg-name="Ziggo Sport Voetbal (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Football / Europe",Ziggo Sport Voetbal (NL)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172699
-#EXTINF:-1 tvg-name="beIN Sports 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/BEIN%20FR1.png" group-title="Football / Europe",beIN Sports 1 (FR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/77904
-#EXTINF:-1 tvg-name="beIN Sports 1 (TR)" group-title="Football / Europe",beIN Sports 1 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227563
-#EXTINF:-1 tvg-name="beIN Sports 2 (FR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE3x1U-tK-KvjSuYKEXVbjkVqz5KvyWYCmCoAQWn-BXvlRaWRrri_BWw" group-title="Football / Europe",beIN Sports 2 (FR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/6430
-#EXTINF:-1 tvg-name="beIN Sports 3 (FR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZy9nXU25imiZehFrMlK6bKKjrtltm_zaLbOZU8BlICUYbrXApveHNkWyc" group-title="Football / Europe",beIN Sports 3 (FR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/6429
-#EXTINF:-1 tvg-name="beIN Sports 3 (TR)" group-title="Football / Europe",beIN Sports 3 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227567
-#EXTINF:-1 tvg-name="beIN Sports 4 (TR)" group-title="Football / Europe",beIN Sports 4 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227569
-#EXTINF:-1 tvg-name="beIN Sports 5 (TR)" group-title="Football / Europe",beIN Sports 5 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227578
+#EXTINF:-1 tvg-name="#VAMOS (ES)" tvg-logo="http://showflix.art:5890/images/f63a1d9780f4bdeb1937feb25368fde5.png" group-title="Football / Italy & Spain",#VAMOS (ES)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179918
+#EXTINF:-1 tvg-name="DAZN Sports 1 (ES)" tvg-logo="http://showflix.art:5890/images/856f28a55effdf8a263d7529ededf9d1.png" group-title="Football / Italy & Spain",DAZN Sports 1 (ES)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180061
+#EXTINF:-1 tvg-name="Movistar Deportes (ES)" tvg-logo="http://showflix.art:5890/images/128a38c9e91795ae082131aae87dd3f0.png" group-title="Football / Italy & Spain",Movistar Deportes (ES)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179923
+#EXTINF:-1 tvg-name="Sky Sport Arena (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Football / Italy & Spain",Sky Sport Arena (IT)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172193
 #EXTINF:-1 tvg-name="Eurosport 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+/EuroSport%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d1%8f.png" group-title="Sport / Motorsport & Extra",Eurosport 1 (FR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47987
 #EXTINF:-1 tvg-name="Eurosport 1 (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Sport / Motorsport & Extra",Eurosport 1 (NL)
@@ -157,18 +167,68 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237525
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237530
 #EXTINF:-1 tvg-name="Sportdigital (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Sport / Motorsport & Extra",Sportdigital (DE)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180209
-#EXTINF:-1 tvg-name="Fox Sports 1 (US)" group-title="Sport / US & Asia",Fox Sports 1 (US)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250293
 #EXTINF:-1 tvg-name="beIN Sports XTRA (US)" group-title="Sport / US & Asia",beIN Sports XTRA (US)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250351
+#EXTINF:-1 tvg-name="Fox Sports 1 (US)" group-title="Sport / US & Asia",Fox Sports 1 (US)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250293
+#EXTINF:-1 tvg-name="ESPNU (US)" group-title="Sport / North America",ESPNU (US)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250276
+#EXTINF:-1 tvg-name="Fox Sports 2 (US)" group-title="Sport / North America",Fox Sports 2 (US)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250302
+#EXTINF:-1 tvg-name="TSN 2 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 2 (CA)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175763
+#EXTINF:-1 tvg-name="TSN 5 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 5 (CA)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175766
+#EXTINF:-1 tvg-name="Canal J (FR)" tvg-logo="http://www8.0zz0.com/2017/07/26/05/409112610.jpg" group-title="Kids & Family",Canal J (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5913
+#EXTINF:-1 tvg-name="Cartoon Network (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcRUyZ-CI2-ZYgF3L6OtyThj7nAxC8FgAHk9DVV97NzPXm5IrP9BThArY7-E" group-title="Kids & Family",Cartoon Network (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5910
+#EXTINF:-1 tvg-name="Disney Channel (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcRcvavtdDPwHGPhdr-jPuF4XQe8nZ47J3TgyQs10QNSnVgNdqrlReU7C0Q" group-title="Kids & Family",Disney Channel (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5895
+#EXTINF:-1 tvg-name="Disney Junior (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcTT7S8_ARNYkxuil68RQFcwmh95VMTmrhEbpc7e3ZSGm_WusaXtPVbvxLcH" group-title="Kids & Family",Disney Junior (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5893
+#EXTINF:-1 tvg-name="Gulli (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcQxwSpXCzUs3LtAI0VJgC93qcSPQOZDQ8EHuBHVJvEOmvZwwR1fuhdXfhL34A" group-title="Kids & Family",Gulli (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5874
+#EXTINF:-1 tvg-name="Nick Jr (FR)" tvg-logo="http://www3.0zz0.com/2017/07/27/04/839162138.jpg" group-title="Kids & Family",Nick Jr (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5858
+#EXTINF:-1 tvg-name="Nickelodeon (FR)" tvg-logo="http://www4.0zz0.com/2017/07/27/04/359063477.png" group-title="Kids & Family",Nickelodeon (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5859
+#EXTINF:-1 tvg-name="Piwi (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcRaU5WdhX5Xz18R0tp6iWOFNM-PbqfQU-MUv68oMmg7qciaaA6rfu2aUUxn" group-title="Kids & Family",Piwi (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5853
+#EXTINF:-1 tvg-name="Teletoon+ (FR)" tvg-logo="http://www8.0zz0.com/2017/07/27/05/296745980.jpg" group-title="Kids & Family",Teletoon+ (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5836
+#EXTINF:-1 tvg-name="Al Arabiya (AR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/MY%20HD/Alarabya.png" group-title="News / World",Al Arabiya (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/72341
+#EXTINF:-1 tvg-name="Al Hadath (AR)" tvg-logo="https://www4.0zz0.com/2020/04/18/21/134137150.png" group-title="News / World",Al Hadath (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/72343
+#EXTINF:-1 tvg-name="Al Mayadeen (AR)" tvg-logo="https://www9.0zz0.com/2020/04/18/22/211575414.jpg" group-title="News / World",Al Mayadeen (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/28067
+#EXTINF:-1 tvg-name="BBC Arabic (AR)" tvg-logo="https://www8.0zz0.com/2020/04/18/21/421059560.png" group-title="News / World",BBC Arabic (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/72345
+#EXTINF:-1 tvg-name="BFM TV (FR)" tvg-logo="http://212.8.253.112/logo/EUROPE/FRANCE/BFMHD.png" group-title="News / World",BFM TV (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/73947
+#EXTINF:-1 tvg-name="CNews PRIME (FR)" group-title="News / World",CNews PRIME (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/269897
+#EXTINF:-1 tvg-name="DW Arabic (AR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8CWrtDZ1_4TUTIrDk_fDNRPDwWn0naB2xKN4YYJvfb_WWtJt2gY6JBA" group-title="News / World",DW Arabic (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/28056
+#EXTINF:-1 tvg-name="EURONEWS (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcT79U6l0Fp8GEVs1Y912BRDupSCdmEx7wOIDfrm041dWEJka1rTcxXx5Lqtfg" group-title="News / World",EURONEWS (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5887
+#EXTINF:-1 tvg-name="France 24 (FR)" tvg-logo="https://static.france24.com/meta_og_twcards/jsonld_publisher.png" group-title="News / World",France 24 (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/95716
+#EXTINF:-1 tvg-name="France 24 Arabic (AR)" tvg-logo="https://www6.0zz0.com/2020/04/18/21/857798367.png" group-title="News / World",France 24 Arabic (AR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/72346
+#EXTINF:-1 tvg-name="I24 NEWS (FR)" tvg-logo="https://cdn.i24news.tv/upload/image/1352b9caa849f9325c12157cf9dfc47bc0e3c73e.png" group-title="News / World",I24 NEWS (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/74442
+#EXTINF:-1 tvg-name="LCI (FR)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/LCI_-_Logo_%28Ao%C3%BBt_2017%29.png" group-title="News / World",LCI (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/74439
+#EXTINF:-1 tvg-name="TV5MONDE INFO (FR)" tvg-logo="https://pbs.twimg.com/profile_images/649226291506475008/bhxaORhF_400x400.png" group-title="News / World",TV5MONDE INFO (FR)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/101907
 #EXTINF:-1 tvg-name="Animal (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Documentaries",Animal (NL)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172685
 #EXTINF:-1 tvg-id="I62.20707.schedulesdirect.org" tvg-name="Animal Planet (UK)" group-title="Documentaries",Animal Planet (UK)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237540
 #EXTINF:-1 tvg-id="I591.62496.schedulesdirect.org" tvg-name="Crime & Investigation (UK)" group-title="Documentaries",Crime & Investigation (UK)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/156669
-#EXTINF:-1 tvg-id="DMAX.uk" tvg-name="DMAX (UK)" group-title="Documentaries",DMAX (UK)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237542
 #EXTINF:-1 tvg-name="Discovery (FR)" tvg-logo="https://live.staticflickr.com/65535/49852835448_d691768b7f.jpg" group-title="Documentaries",Discovery (FR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47983
 #EXTINF:-1 tvg-id="Discovery.HD.uk" tvg-name="Discovery Channel (UK)" group-title="Documentaries",Discovery Channel (UK)
@@ -181,6 +241,8 @@ http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/156652
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/156655
 #EXTINF:-1 tvg-name="Discovery+ History (UK)" group-title="Documentaries",Discovery+ History (UK)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237567
+#EXTINF:-1 tvg-id="DMAX.uk" tvg-name="DMAX (UK)" group-title="Documentaries",DMAX (UK)
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237542
 #EXTINF:-1 tvg-name="Documentary+ (UK)" group-title="Documentaries",Documentary+ (UK)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237554
 #EXTINF:-1 tvg-name="Food Network (UK)" group-title="Documentaries",Food Network (UK)
@@ -261,12 +323,12 @@ http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
 http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="Khushboo Bangla HD" group-title="Premium Movies",Khushboo Bangla HD
 https://mumt01.tangotv.in/O5aw8Zn3KHUSHBOOTVBANGLA/index.m3u8
-#EXTINF:-1 tvg-id="I244.11097.schedulesdirect.org" tvg-name="SYFY HD" group-title="Premium Movies",SYFY HD
-http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-id="I528.57569.schedulesdirect.org" tvg-name="Starz Comedy HD" group-title="Premium Movies",Starz Comedy HD
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
 #EXTINF:-1 tvg-name="Starz Kids & Family HD" group-title="Premium Movies",Starz Kids & Family HD
 http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8
+#EXTINF:-1 tvg-id="I244.11097.schedulesdirect.org" tvg-name="SYFY HD" group-title="Premium Movies",SYFY HD
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-name="Warner Channel Colombia HD" group-title="Premium Movies",Warner Channel Colombia HD
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-name="Warner Channel HD" group-title="Premium Movies",Warner Channel HD
@@ -297,10 +359,6 @@ https://live-fi.tvkaista.net/mtv3/live.m3u8?src=freetv
 http://90.183.52.46:4000/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="I241.11163.schedulesdirect.org" tvg-name="Paramount Network HD" group-title="Movies & General",Paramount Network HD
 http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
-#EXTINF:-1 tvg-name="SUMtv English" group-title="Movies & General",SUMtv English
-https://bozztv.com/uni10rtmp/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="SUMtv Latino" group-title="Movies & General",SUMtv Latino
-https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Sony Aath HD" group-title="Movies & General",Sony Aath HD
 http://27.124.71.27/Sony_Aath/index.m3u8
 #EXTINF:-1 tvg-id="I1137.31759.schedulesdirect.org" tvg-name="Sony Channel HD" group-title="Movies & General",Sony Channel HD
@@ -317,6 +375,10 @@ https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/
 https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/playlist.m3u8
 #EXTINF:-1 tvg-name="Sony One Hits Comedie HD" group-title="Movies & General",Sony One Hits Comedie HD
 https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
+#EXTINF:-1 tvg-name="SUMtv English" group-title="Movies & General",SUMtv English
+https://bozztv.com/uni10rtmp/ssstv1-cdn/smil:ssstv1web.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="SUMtv Latino" group-title="Movies & General",SUMtv Latino
+https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="TNT Novelas HD" group-title="Movies & General",TNT Novelas HD
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 #EXTINF:-1 tvg-name="TNT Sports Premium ArgentinaHD HD" group-title="Movies & General",TNT Sports Premium ArgentinaHD HD
@@ -337,12 +399,12 @@ https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f
 https://dash4.antik.sk/live/test_skynews/playlist.m3u8
 #EXTINF:-1 tvg-name="Sky News Weather" group-title="World News HD",Sky News Weather
 https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
+#EXTINF:-1 tvg-name="TalkTV" group-title="World News HD",TalkTV
+https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="I1283.105269.schedulesdirect.org" tvg-name="TRT World" group-title="World News HD",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="TVP World" group-title="World News HD",TVP World
 https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
-#EXTINF:-1 tvg-name="TalkTV" group-title="World News HD",TalkTV
-https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-id="I1382.114980.schedulesdirect.org" tvg-name="WION" group-title="World News HD",WION
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 #EXTINF:-1 tvg-name="Amarin TV" group-title="Thai Premium",Amarin TV
@@ -357,10 +419,10 @@ https://live-us1.thaimomo.com/live-as/chgmmchannel-3/playlist.m3u8
 https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="MONO 29" group-title="Thai Premium",MONO 29
 https://live-us1.thaimomo.com/live-as/chmono29-2/playlist.m3u8
-#EXTINF:-1 tvg-name="NBT 2 HD" group-title="Thai Premium",NBT 2 HD
-https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="Nation TV" group-title="Thai Premium",Nation TV
 https://live-us1.thaimomo.com/live-as/chNation-3/playlist.m3u8
+#EXTINF:-1 tvg-name="NBT 2 HD" group-title="Thai Premium",NBT 2 HD
+https://cdn-edge.iiptvcdn.com/live_event/smil:f180-054a-38d7-ce66-f7cf.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="One 31" group-title="Thai Premium",One 31
 https://live-us1.thaimomo.com/live-as/chone-3/playlist.m3u8
 #EXTINF:-1 tvg-name="Thai PBS" group-title="Thai Premium",Thai PBS
@@ -449,12 +511,12 @@ https://stream1.stou.ac.th/live/stou_720p/playlist.m3u8
 https://live.bangkokstream.com:19360/suwannabhumi/suwannabhumi.m3u8
 #EXTINF:-1 tvg-name="T Sports 7" group-title="Thai Free TV",T Sports 7
 https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
+#EXTINF:-1 tvg-name="Thai Chaiyo" group-title="Thai Free TV",Thai Chaiyo
+https://live.thaichaiyo.tv/tcy/live-transmux.m3u8
 #EXTINF:-1 tvg-name="TNN16" group-title="Thai Free TV",TNN16
 https://live-us1.thaimomo.com/live-as/chtnn24-2/playlist.m3u8
 #EXTINF:-1 tvg-name="TV Muslim Thailand" group-title="Thai Free TV",TV Muslim Thailand
 https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
-#EXTINF:-1 tvg-name="Thai Chaiyo" group-title="Thai Free TV",Thai Chaiyo
-https://live.thaichaiyo.tv/tcy/live-transmux.m3u8
 #EXTINF:-1 tvg-name="Umm TV" group-title="Thai Free TV",Umm TV
 https://live-us1.thaimomo.com/live-as/chtvb-2/playlist.m3u8
 #EXTINF:-1 tvg-name="Vipa TV" group-title="Thai Free TV",Vipa TV
