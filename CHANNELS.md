@@ -8,7 +8,7 @@ every one of them was pulled from the Mi Box itself before being written in.
 
 | group | n | what is in it |
 |---|---|---|
-| Football / UK — Sky & TNT | 15 | Sky Sports Main Event (4K feed), Football, Premier League, Action, Mix, Plus, News; TNT Sports 1-4 |
+| Football / UK — Sky & TNT | 15 | Sky Sports Main Event (HD feed, the 4K one is 28 Mbps and buys nothing), Football, Premier League, Action, Mix, Plus, News; TNT Sports 1-4 |
 | Football / UK — Club & Free | 3 | LFC TV, Premier Sports 1, Racing UK |
 | Football / beIN Sports | 20 | beIN 1-9 (Arabic), beIN 1-2 English, beIN FR 1-3, beIN TR 1-5 |
 | Football / Europe | 44 | Sport TV 1-5 + DAZN (PT), ESPN 1-4 + Ziggo (NL), Fox Sports 501-507 (AU), Sky Sport Bundesliga 1-4 + Sky Sport 1/2/Premier League/Top Event (DE), Movistar LaLiga + GOL TV (ES), RMC Sport 1-2 + Canal+ Sport (FR), Sky Sport Uno (IT), Tivibu Spor + S Sport (TR) |

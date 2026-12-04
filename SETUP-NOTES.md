@@ -402,3 +402,32 @@ Pi rather than the box.
 * refresh through `tools/push_local.sh` → 241 channels, guide stamp moves, the
   day's schedule renders
 * playback: Sky Sports Main Event 10.6 MB / 8 s
+
+## 2026-12-04 — box moved to 5 GHz; the Wi-Fi ceiling was the stall
+
+The football channels were not a source problem. Measured the link, not the player:
+
+* box Wi-Fi: **2.4 GHz**, 2432 MHz, −57 dBm, 60 Mbps PHY → **11.9 Mbps** real
+  (40 MB pulled from the Pi: 1.49 MB/s)
+* the feeds, probed: beIN Sports 4 64.6 Mbps, beIN 1/2 English ~40, TNT Sports 4 31,
+  Sky Sports Action 30, TNT Sports 1 27, Sky Sports Main Event 21.9
+
+So every football feed was larger than the pipe. 2.4 GHz was turned off on the router;
+the box re-associated to the 5 GHz BSS of `BE6500` by itself:
+
+* now 5200 MHz, 260 Mbps PHY, same IP
+* same 40 MB test: **14.6 MB/s = 116 Mbps** (≈10×)
+* beIN Sports 4 (the heaviest) plays with steady traffic and no gaps; audio track
+  `state:started`; no buffering spinner
+
+Things learned while measuring:
+
+* "0 bytes in 5 s" from Televizo is **not** a stall — ExoPlayer fills its buffer and
+  stops reading. Judge by the audio track state, not by the byte counter.
+* probe.py's kbps is a peak, not a sustained rate: the panel serves ~12 Mbps per
+  connection whatever the stream claims. That is why the 4K Main Event feed is not
+  worth using — the entry now points at the HD feed (237518) instead of 4K (237519).
+* Televizo's Network buffer size is a **Premium** setting (only "Normal" is free).
+* 5 GHz RSSI here is −73 (worse than 2.4's −57). It works, but a USB-Ethernet
+  adapter (drivers `asix`, `ax88179`, `r8152`, `smsc95xx` are in the kernel,
+  `EthernetTracker` uses `eth\d`) is the durable answer if 5 GHz turns flaky.
