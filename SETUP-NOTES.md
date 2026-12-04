@@ -359,3 +359,46 @@ unless you add it.
   the full day's schedule render on channel details
 * playback after the switch: TNT Sports 1 pulled 5.8 MB/8 s (0.23 MB/8 s while the
   portal token was still opening), i.e. genuinely streaming
+
+## 2026-12-04 — moved the hosting to the Raspberry Pi (10.8.0.9)
+
+The loopback server on the box worked, but a **reboot kills it** and Televizo's
+guide cache does not survive a reboot either (the playlist does — see the reboot
+test below). Hosting on the always-on Pi removes that chore: the box now reads the
+same two files from `http://10.8.0.9:8080/`, which is still LAN-only, so no outside
+host is involved and the house is not exposed.
+
+Server (on the Pi, as user `msc`):
+
+* `systemd` unit `iptv-http.service` — `python3 -m http.server 8080` rooted at
+  `/srv/iptv`, `enabled` so it comes back by itself after a reboot
+* files `/srv/iptv/final5.m3u` (header `x-tvg-url=http://10.8.0.9:8080/epg.xml`)
+  and `/srv/iptv/epg.xml`
+* port 8080 is not forwarded by the router → LAN only. The Pi also runs Tailscale
+  (`100.119.122.39`) if the list ever needs to be reached from outside
+* access: ssh key `alpha@…id_ed25519` added to `msc`'s `authorized_keys`
+
+App on the box now: playlist `IPTV` → `http://10.8.0.9:8080/final5.m3u`,
+guide `IPTV EPG` → `http://10.8.0.9:8080/epg.xml`. The box-side busybox server is
+stopped (`tools/box-local-serve.sh` still exists as a fallback, e.g. if the Pi is
+down and you must refresh with the PC off).
+
+### Reboot test on the box (2026-12-04, before the move)
+
+`adb reboot` → device back in 50 s. Result:
+
+* busybox httpd: gone (expected, no root boot hook)
+* playlist: **survived** — 241 channels and every group still listed from the app's
+  own cache, Sky Sports Main Event still pulled 8.9 MB/8 s
+* guide: **did not survive** — channel rows read "EPG not available" / "No data"
+
+So a reboot alone never breaks playback; it leaves the box without an up-to-date
+guide until something serves it. That asymmetry is why the guide now comes from the
+Pi rather than the box.
+
+### Verified after the move
+
+* playlist + EPG fetch the Pi from the box itself (HTTP 200 on both, from the box)
+* refresh through `tools/push_local.sh` → 241 channels, guide stamp moves, the
+  day's schedule renders
+* playback: Sky Sports Main Event 10.6 MB / 8 s

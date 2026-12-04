@@ -49,19 +49,19 @@ Panel quirks worth knowing:
 
 ## Refresh
 
-The box serves its own playlist and guide from `127.0.0.1:8080` (files in
-`/sdcard/iptv`), so nothing is fetched from an outside host.
+The playlist and guide are served by the Raspberry Pi (`10.8.0.9:8080`, files in
+`/srv/iptv`, systemd unit `iptv-http.service`) — LAN only, nothing external.
 
 ```sh
 tools/refresh.sh              # pulls the panel, re-probes, rebuilds, verifies on the box
 tools/refresh.sh --no-box     # faster, PC-side probing only
-tools/push_local.sh           # copy the new files onto the box + refresh the app
-tools/box-local-serve.sh start|status|stop   # control the loopback server
+tools/push_local.sh           # publish the new files to the Pi + refresh the app
 ```
 
 `refresh.sh` alone only updates the files in this folder — `push_local.sh` is what
-puts them on the box and updates Televizo (it also starts the server, which does not
-survive a reboot). The GitHub repo is a backup copy only; the box does not use it.
+publishes them and updates Televizo. The GitHub repo is a backup copy only; the box
+does not use it. `tools/box-local-serve.sh start|status|stop` drives the old
+on-box loopback server, kept as a fallback if the Pi is unavailable.
 
 Scripts: `portal_pull.py` (catalogue), `portal_select.py` (which channels),
 `probe.py` (resolution/bitrate/stability, own TS+SPS parser, no ffmpeg needed),
