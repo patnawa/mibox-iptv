@@ -1,206 +1,616 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/patnawa/mibox-iptv/main/epg.xml"
+#EXTM3U x-tvg-url="http://10.8.0.9:8080/epg.xml"
+#EXTINF:-1 tvg-name="beIN Sports 7" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%205%20%20FHD.png" group-title="Football / Matchday & PPV",beIN Sports 7
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7269
+#EXTINF:-1 tvg-name="beIN Sports 8" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%206%20FHD.png" group-title="Football / Matchday & PPV",beIN Sports 8
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7268
+#EXTINF:-1 tvg-name="beIN Sports 9" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%207%20FHD.png" group-title="Football / Matchday & PPV",beIN Sports 9
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7267
+#EXTINF:-1 tvg-id="I867.79027.schedulesdirect.org" tvg-name="Premier Sports 1" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20UK.png" group-title="Football / Matchday & PPV",Premier Sports 1
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/141509
+#EXTINF:-1 tvg-name="Sky Sports Plus" group-title="Football / Matchday & PPV",Sky Sports Plus
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237523
 #EXTINF:-1 tvg-name="Sky Sports Action" group-title="Football / UK — Sky & TNT",Sky Sports Action
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237524
 #EXTINF:-1 tvg-id="I1001.104327.schedulesdirect.org" tvg-name="Sky Sports Football" group-title="Football / UK — Sky & TNT",Sky Sports Football
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237521
 #EXTINF:-1 tvg-id="I1000.49609.schedulesdirect.org" tvg-name="Sky Sports Main Event" group-title="Football / UK — Sky & TNT",Sky Sports Main Event
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237518
 #EXTINF:-1 tvg-id="I1093.100265.schedulesdirect.org" tvg-name="Sky Sports Mix" group-title="Football / UK — Sky & TNT",Sky Sports Mix
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237522
-#EXTINF:-1 tvg-name="Sky Sports News" group-title="Football / UK — Sky & TNT",Sky Sports News
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237517
-#EXTINF:-1 tvg-name="Sky Sports Plus" group-title="Football / UK — Sky & TNT",Sky Sports Plus
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237523
 #EXTINF:-1 tvg-id="I1098.89362.schedulesdirect.org" tvg-name="Sky Sports Premier League" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20UK.png" group-title="Football / UK — Sky & TNT",Sky Sports Premier League
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/100679
 #EXTINF:-1 tvg-id="TNT.Sports.1.HD.uk" tvg-name="TNT Sports 1" group-title="Football / UK — Sky & TNT",TNT Sports 1
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237535
-#EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" tvg-name="TNT Sports 2" group-title="Football / UK — Sky & TNT",TNT Sports 2
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237536
 #EXTINF:-1 tvg-id="TNT.Sports.3.HD.uk" tvg-name="TNT Sports 3" group-title="Football / UK — Sky & TNT",TNT Sports 3
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237537
 #EXTINF:-1 tvg-id="TNT.Sports.4.HD.uk" tvg-name="TNT Sports 4" group-title="Football / UK — Sky & TNT",TNT Sports 4
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237538
-#EXTINF:-1 tvg-id="LFCTV.HD.uk" tvg-name="LFC TV" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20UK.png" group-title="Football / UK — Club & Free",LFC TV
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/100683
-#EXTINF:-1 tvg-id="I867.79027.schedulesdirect.org" tvg-name="Premier Sports 1" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20UK.png" group-title="Football / UK — Club & Free",Premier Sports 1
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/141509
+#EXTINF:-1 tvg-id="TNT.Sports.2.HD.uk" tvg-name="TNT Sports 2" group-title="Football / UK — Sky & TNT",TNT Sports 2
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237536
+#EXTINF:-1 tvg-name="Sky Sports News" group-title="Football / UK — Sky & TNT",Sky Sports News
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237517
 #EXTINF:-1 tvg-name="Racing UK" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20UK.png" group-title="Football / UK — Club & Free",Racing UK
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/100682
-#EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%20premium%201%20FHD.png" group-title="Football / beIN Sports",beIN Sports 1
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7266
-#EXTINF:-1 tvg-name="beIN Sports 1 English" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%201%20ENGLISH%20%20FHD.png" group-title="Football / beIN Sports",beIN Sports 1 English
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/71694
-#EXTINF:-1 tvg-name="beIN Sports 2" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%20premium%202%20FHD.png" group-title="Football / beIN Sports",beIN Sports 2
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/107267
-#EXTINF:-1 tvg-name="beIN Sports 2 English" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%202%20ENGLISH%20%20FHD.png" group-title="Football / beIN Sports",beIN Sports 2 English
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/88499
-#EXTINF:-1 tvg-name="beIN Sports 3" tvg-logo="kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein sports premium 3 FHD.png" group-title="Football / beIN Sports",beIN Sports 3
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7264
-#EXTINF:-1 tvg-name="beIN Sports 4" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%201%20FHD.png" group-title="Football / beIN Sports",beIN Sports 4
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7273
-#EXTINF:-1 tvg-name="beIN Sports 5" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%202%20FHD.png" group-title="Football / beIN Sports",beIN Sports 5
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7272
-#EXTINF:-1 tvg-name="beIN Sports 6" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%204%20FHD.png" group-title="Football / beIN Sports",beIN Sports 6
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7270
-#EXTINF:-1 tvg-name="beIN Sports 7" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%205%20%20FHD.png" group-title="Football / beIN Sports",beIN Sports 7
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7269
-#EXTINF:-1 tvg-name="beIN Sports 8" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%206%20FHD.png" group-title="Football / beIN Sports",beIN Sports 8
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7268
-#EXTINF:-1 tvg-name="beIN Sports 9" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%207%20FHD.png" group-title="Football / beIN Sports",beIN Sports 9
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7267
-#EXTINF:-1 tvg-name="beIN Sports 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/BEIN%20FR1.png" group-title="Football / Europe",beIN Sports 1 (FR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/77904
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/100682.ts
+#EXTINF:-1 tvg-id="LFCTV.HD.uk" tvg-name="LFC TV" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20UK.png" group-title="Football / UK — Club & Free",LFC TV
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/100683
+#EXTINF:-1 tvg-name="SKY SPORT 10 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 10 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180249.ts
+#EXTINF:-1 tvg-name="SKY SPORT 2 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 2 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180240.ts
+#EXTINF:-1 tvg-name="SKY SPORT 5 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 5 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180244.ts
+#EXTINF:-1 tvg-name="SKY SPORT 6 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 6 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180245.ts
+#EXTINF:-1 tvg-name="SKY SPORT Austria 2 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT Austria 2 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180252.ts
+#EXTINF:-1 tvg-name="SKY SPORT Bundesliga 5 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT Bundesliga 5 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180232.ts
+#EXTINF:-1 tvg-name="SKY SPORT 3 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 3 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180242.ts
+#EXTINF:-1 tvg-name="SKY SPORT 4 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 4 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180243.ts
+#EXTINF:-1 tvg-name="SKY SPORT 7 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 7 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180246.ts
+#EXTINF:-1 tvg-name="SKY SPORT 8 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 8 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180247.ts
+#EXTINF:-1 tvg-name="SKY SPORT 9 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT 9 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180248.ts
+#EXTINF:-1 tvg-name="SKY SPORT Bundesliga 10 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT Bundesliga 10 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180237.ts
+#EXTINF:-1 tvg-name="SKY SPORT Bundesliga 6 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT Bundesliga 6 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180233.ts
+#EXTINF:-1 tvg-name="SKY SPORT Bundesliga 7 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT Bundesliga 7 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180234.ts
+#EXTINF:-1 tvg-name="SKY SPORT Bundesliga 8 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT Bundesliga 8 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180235.ts
+#EXTINF:-1 tvg-name="SKY SPORT Bundesliga 9 (DE)" group-title="Football / Bundesliga & DE",SKY SPORT Bundesliga 9 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180236.ts
+#EXTINF:-1 tvg-name="Sky Sport Arena (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Football / Italy",Sky Sport Arena (IT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172193
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES (ES)" group-title="Football / Spain",M.LIGA CAMPEONES (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179949.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES 2 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES 2 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179954.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES 6 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES 6 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179957.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES7 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES7 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179959.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES8 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES8 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179960.ts
+#EXTINF:-1 tvg-name="Movistar Deportes (ES)" tvg-logo="http://showflix.art:5890/images/128a38c9e91795ae082131aae87dd3f0.png" group-title="Football / Spain",Movistar Deportes (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179923
+#EXTINF:-1 tvg-name="Movistar Deportes 2 (ES)" group-title="Football / Spain",Movistar Deportes 2 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179926.ts
+#EXTINF:-1 tvg-name="Movistar Deportes 3 (ES)" group-title="Football / Spain",Movistar Deportes 3 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179927.ts
+#EXTINF:-1 tvg-name="Movistar LaLiga 1 (ES)" group-title="Football / Spain",Movistar LaLiga 1 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179939.ts
+#EXTINF:-1 tvg-name="Movistar LALIGA 2 (ES)" group-title="Football / Spain",Movistar LALIGA 2 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179941.ts
+#EXTINF:-1 tvg-name="Movistar LALIGA 4 (ES)" group-title="Football / Spain",Movistar LALIGA 4 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179944.ts
+#EXTINF:-1 tvg-name="Movistar LALIGA TV (ES)" group-title="Football / Spain",Movistar LALIGA TV (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179938.ts
+#EXTINF:-1 tvg-name="#VAMOS (ES)" tvg-logo="http://showflix.art:5890/images/f63a1d9780f4bdeb1937feb25368fde5.png" group-title="Football / Spain",#VAMOS (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179919.ts
+#EXTINF:-1 tvg-name="M+LIGA HYPERMOTIONV TV (ES)" group-title="Football / Spain",M+LIGA HYPERMOTIONV TV (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179947.ts
+#EXTINF:-1 tvg-name="M+LIGA HYPERMOTIONV TV 2 (ES)" group-title="Football / Spain",M+LIGA HYPERMOTIONV TV 2 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179948.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES 3 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES 3 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179955.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES 4 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES 4 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179956.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES 5 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES 5 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179958.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES1 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES1 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179951.ts
+#EXTINF:-1 tvg-name="M.LIGA CAMPEONES2 (ES)" group-title="Football / Spain",M.LIGA CAMPEONES2 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179953.ts
+#EXTINF:-1 tvg-name="Movistar Deportes 4 (ES)" group-title="Football / Spain",Movistar Deportes 4 (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179928.ts
 #EXTINF:-1 tvg-name="beIN Sports 1 (TR)" group-title="Football / Europe",beIN Sports 1 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227563
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/6431.ts
 #EXTINF:-1 tvg-name="beIN Sports 2 (FR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSE3x1U-tK-KvjSuYKEXVbjkVqz5KvyWYCmCoAQWn-BXvlRaWRrri_BWw" group-title="Football / Europe",beIN Sports 2 (FR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/6430
-#EXTINF:-1 tvg-name="beIN Sports 3 (FR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZy9nXU25imiZehFrMlK6bKKjrtltm_zaLbOZU8BlICUYbrXApveHNkWyc" group-title="Football / Europe",beIN Sports 3 (FR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/6429
-#EXTINF:-1 tvg-name="beIN Sports 3 (TR)" group-title="Football / Europe",beIN Sports 3 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227567
-#EXTINF:-1 tvg-name="beIN Sports 4 (TR)" group-title="Football / Europe",beIN Sports 4 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227569
-#EXTINF:-1 tvg-name="beIN Sports 5 (TR)" group-title="Football / Europe",beIN Sports 5 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227578
 #EXTINF:-1 tvg-name="Canal+ Sport (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/CANAL+SPORT.png" group-title="Football / Europe",Canal+ Sport (FR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47969
 #EXTINF:-1 tvg-name="DAZN 1 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",DAZN 1 (PT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179131
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179131.ts
 #EXTINF:-1 tvg-name="DAZN 2 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",DAZN 2 (PT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179133
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179133.ts
 #EXTINF:-1 tvg-name="DAZN 3 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",DAZN 3 (PT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179135
-#EXTINF:-1 tvg-name="ESPN 1 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaO8BFY4rOmzPGiAgZLF8wp93RKLDab6ahLaiTvUVzoxSs0bweUa9zLqvT" group-title="Football / Europe",ESPN 1 (NL)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47882
-#EXTINF:-1 tvg-name="ESPN 2 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTjSOscOizm7nHSo82cy8aoibgz4B_r790Fg2A8D2o_eqTea6awS_ChD0" group-title="Football / Europe",ESPN 2 (NL)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47881
-#EXTINF:-1 tvg-name="ESPN 3 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaYUcjCRvIaUVJbwMv8mVLMx3FM5trs3YEL87J_DK79HU7zCW16XIX3UA" group-title="Football / Europe",ESPN 3 (NL)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47880
-#EXTINF:-1 tvg-name="ESPN 4 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Y2HHszcEL5UxQdhhzYrI0hP06EYIi6dIQksCysvOxvgywLUe4qWI1mM" group-title="Football / Europe",ESPN 4 (NL)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47879
-#EXTINF:-1 tvg-name="Fox Sports 501 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 501 (AU)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165307
-#EXTINF:-1 tvg-name="Fox Sports 502 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 502 (AU)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165309
-#EXTINF:-1 tvg-name="Fox Sports 504 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 504 (AU)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165313
-#EXTINF:-1 tvg-name="Fox Sports 505 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 505 (AU)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165315
-#EXTINF:-1 tvg-name="Fox Sports 506 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 506 (AU)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165317
-#EXTINF:-1 tvg-name="Fox Sports 507 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 507 (AU)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165318
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179135.ts
 #EXTINF:-1 tvg-name="GOL TV (ES)" tvg-logo="http://showflix.art:5890/images/1a2f93cc3fcd06c5973fcb4205b96177.png" group-title="Football / Europe",GOL TV (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179916
 #EXTINF:-1 tvg-name="LaLiga TV Bar (ES)" tvg-logo="http://showflix.art:5890/images/29404eef4f49bd614e74aa4e27aa363c.png" group-title="Football / Europe",LaLiga TV Bar (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179937
 #EXTINF:-1 tvg-name="Movistar LaLiga (ES)" tvg-logo="http://showflix.art:5890/images/1f0cd502410df52ebf22f93172fda512.png" group-title="Football / Europe",Movistar LaLiga (ES)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179939
 #EXTINF:-1 tvg-name="RMC Sport 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/RMC%20SPORT1.png" group-title="Football / Europe",RMC Sport 1 (FR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/48019
 #EXTINF:-1 tvg-name="RMC Sport 2 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/RMC%20SPORT2%20HD.png" group-title="Football / Europe",RMC Sport 2 (FR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/48020
-#EXTINF:-1 tvg-name="S Sport (TR)" group-title="Football / Europe",S Sport (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227607
-#EXTINF:-1 tvg-name="Sky Sport 1 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport 1 (DE)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180238
-#EXTINF:-1 tvg-name="Sky Sport Bundesliga 1 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Bundesliga 1 (DE)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180226
-#EXTINF:-1 tvg-name="Sky Sport Bundesliga 2 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Bundesliga 2 (DE)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180229
 #EXTINF:-1 tvg-name="Sky Sport Bundesliga 3 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Bundesliga 3 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180230
-#EXTINF:-1 tvg-name="Sky Sport Bundesliga 4 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Bundesliga 4 (DE)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180231
-#EXTINF:-1 tvg-name="Sky Sport Premier League (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Premier League (DE)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180215
-#EXTINF:-1 tvg-name="Sky Sport Top Event (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Top Event (DE)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180220
-#EXTINF:-1 tvg-name="Sky Sport Uno (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Football / Europe",Sky Sport Uno (IT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172232
-#EXTINF:-1 tvg-name="Sport TV 1 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",Sport TV 1 (PT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179121
 #EXTINF:-1 tvg-name="Sport TV 2 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",Sport TV 2 (PT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179123
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179123.ts
 #EXTINF:-1 tvg-name="Sport TV 3 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",Sport TV 3 (PT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179125
 #EXTINF:-1 tvg-name="Sport TV 4 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",Sport TV 4 (PT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179127
 #EXTINF:-1 tvg-name="Sport TV 5 (PT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Bortugal%20HD.png" group-title="Football / Europe",Sport TV 5 (PT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179129
-#EXTINF:-1 tvg-name="Tivibu Spor 1 (TR)" group-title="Football / Europe",Tivibu Spor 1 (TR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227583
-#EXTINF:-1 tvg-name="Ziggo Sport Select (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Football / Europe",Ziggo Sport Select (NL)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172700
+#EXTINF:-1 tvg-name="Tennis Channel HD (US)" group-title="Football / Europe",Tennis Channel HD (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250291.ts
 #EXTINF:-1 tvg-name="Ziggo Sport Voetbal (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Football / Europe",Ziggo Sport Voetbal (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172699
-#EXTINF:-1 tvg-name="#VAMOS (ES)" tvg-logo="http://showflix.art:5890/images/f63a1d9780f4bdeb1937feb25368fde5.png" group-title="Football / Italy & Spain",#VAMOS (ES)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179918
-#EXTINF:-1 tvg-name="DAZN Sports 1 (ES)" tvg-logo="http://showflix.art:5890/images/856f28a55effdf8a263d7529ededf9d1.png" group-title="Football / Italy & Spain",DAZN Sports 1 (ES)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180061
-#EXTINF:-1 tvg-name="Movistar Deportes (ES)" tvg-logo="http://showflix.art:5890/images/128a38c9e91795ae082131aae87dd3f0.png" group-title="Football / Italy & Spain",Movistar Deportes (ES)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179923
-#EXTINF:-1 tvg-name="Sky Sport Arena (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Football / Italy & Spain",Sky Sport Arena (IT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172193
-#EXTINF:-1 tvg-name="Eurosport 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+/EuroSport%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d1%8f.png" group-title="Sport / Motorsport & Extra",Eurosport 1 (FR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47987
-#EXTINF:-1 tvg-name="Eurosport 1 (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Sport / Motorsport & Extra",Eurosport 1 (NL)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172706
-#EXTINF:-1 tvg-name="Eurosport 2 (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Sport / Motorsport & Extra",Eurosport 2 (NL)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172707
-#EXTINF:-1 tvg-name="Outdoor (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Sport / Motorsport & Extra",Outdoor (AU)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165279
-#EXTINF:-1 tvg-name="Sky Sport MotoGP (IT)" group-title="Sport / Motorsport & Extra",Sky Sport MotoGP (IT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/253939
-#EXTINF:-1 tvg-name="Sky Sport NBA (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Sport / Motorsport & Extra",Sky Sport NBA (IT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172196
-#EXTINF:-1 tvg-name="Sky Sport Tennis (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Sport / Motorsport & Extra",Sky Sport Tennis (IT)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172291
+#EXTINF:-1 tvg-name="beIN Sports 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+fr/BEIN%20FR1.png" group-title="Football / Europe",beIN Sports 1 (FR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/77904
+#EXTINF:-1 tvg-name="beIN Sports 3 (FR)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZy9nXU25imiZehFrMlK6bKKjrtltm_zaLbOZU8BlICUYbrXApveHNkWyc" group-title="Football / Europe",beIN Sports 3 (FR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5924.ts
+#EXTINF:-1 tvg-name="beIN Sports 3 (TR)" group-title="Football / Europe",beIN Sports 3 (TR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5924.ts
+#EXTINF:-1 tvg-name="ESPN 1 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaO8BFY4rOmzPGiAgZLF8wp93RKLDab6ahLaiTvUVzoxSs0bweUa9zLqvT" group-title="Football / Europe",ESPN 1 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47882
+#EXTINF:-1 tvg-name="ESPN 2 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTjSOscOizm7nHSo82cy8aoibgz4B_r790Fg2A8D2o_eqTea6awS_ChD0" group-title="Football / Europe",ESPN 2 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47881
+#EXTINF:-1 tvg-name="ESPN 3 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaYUcjCRvIaUVJbwMv8mVLMx3FM5trs3YEL87J_DK79HU7zCW16XIX3UA" group-title="Football / Europe",ESPN 3 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47880
+#EXTINF:-1 tvg-name="ESPN 4 (NL)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_Y2HHszcEL5UxQdhhzYrI0hP06EYIi6dIQksCysvOxvgywLUe4qWI1mM" group-title="Football / Europe",ESPN 4 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47879
+#EXTINF:-1 tvg-name="Fox Sports 506 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 506 (AU)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165316.ts
+#EXTINF:-1 tvg-name="Fox Sports 507 (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Football / Europe",Fox Sports 507 (AU)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165318.ts
+#EXTINF:-1 tvg-name="Sky Sport 1 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport 1 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180238
+#EXTINF:-1 tvg-name="Sky Sport Bundesliga 1 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Bundesliga 1 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180226
+#EXTINF:-1 tvg-name="Sky Sport Bundesliga 2 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Bundesliga 2 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180229
+#EXTINF:-1 tvg-name="Sky Sport Bundesliga 4 (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Bundesliga 4 (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180231
+#EXTINF:-1 tvg-name="Sky Sport Premier League (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Premier League (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180215
+#EXTINF:-1 tvg-name="Sky Sport Top Event (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Football / Europe",Sky Sport Top Event (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180220
+#EXTINF:-1 tvg-name="Sky Sport Uno (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Football / Europe",Sky Sport Uno (IT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172232
+#EXTINF:-1 tvg-name="Ziggo Sport 2 (NL)" group-title="Football / Netherlands",Ziggo Sport 2 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47844.ts
+#EXTINF:-1 tvg-name="ESPN SPORTS 1 (NL)" group-title="Football / Netherlands",ESPN SPORTS 1 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47882.ts
+#EXTINF:-1 tvg-name="ESPN SPORTS 2 (NL)" group-title="Football / Netherlands",ESPN SPORTS 2 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47881.ts
+#EXTINF:-1 tvg-name="ESPN SPORTS 3 (NL)" group-title="Football / Netherlands",ESPN SPORTS 3 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47880.ts
+#EXTINF:-1 tvg-name="ESPN SPORTS 4 (NL)" group-title="Football / Netherlands",ESPN SPORTS 4 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47879.ts
+#EXTINF:-1 tvg-name="Ziggo Sport 1 (NL)" group-title="Football / Netherlands",Ziggo Sport 1 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47845.ts
+#EXTINF:-1 tvg-name="Ziggo Sport 4 (NL)" group-title="Football / Netherlands",Ziggo Sport 4 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47842.ts
+#EXTINF:-1 tvg-name="DAZN 4 (PT)" group-title="Football / Portugal",DAZN 4 (PT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179136.ts
+#EXTINF:-1 tvg-name="SPORT TV 1 (PT)" group-title="Football / Portugal",SPORT TV 1 (PT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179120.ts
+#EXTINF:-1 tvg-name="SPORT TV NBA (PT)" group-title="Football / Portugal",SPORT TV NBA (PT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179116.ts
+#EXTINF:-1 tvg-name="SPORT TV+ (PT)" group-title="Football / Portugal",SPORT TV+ (PT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/179118.ts
+#EXTINF:-1 tvg-name="beIN Sports 1" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%20premium%201%20FHD.png" group-title="Football / beIN Sports",beIN Sports 1
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7266
+#EXTINF:-1 tvg-name="beIN Sports 1 English" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%201%20ENGLISH%20%20FHD.png" group-title="Football / beIN Sports",beIN Sports 1 English
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/71694
+#EXTINF:-1 tvg-name="beIN Sports 2" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%20premium%202%20FHD.png" group-title="Football / beIN Sports",beIN Sports 2
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/107267
+#EXTINF:-1 tvg-name="beIN Sports 2 English" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%202%20ENGLISH%20%20FHD.png" group-title="Football / beIN Sports",beIN Sports 2 English
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/88499
+#EXTINF:-1 tvg-name="beIN Sports 3" tvg-logo="kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein sports premium 3 FHD.png" group-title="Football / beIN Sports",beIN Sports 3
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7264
+#EXTINF:-1 tvg-name="beIN Sports 4" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%201%20FHD.png" group-title="Football / beIN Sports",beIN Sports 4
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7273
+#EXTINF:-1 tvg-name="beIN Sports 5" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%202%20FHD.png" group-title="Football / beIN Sports",beIN Sports 5
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7272
+#EXTINF:-1 tvg-name="beIN Sports 6" tvg-logo="http://kinglogo.newtvhd.com/logoo/BEIN4K/FHD/bein%20sports%204%20FHD.png" group-title="Football / beIN Sports",beIN Sports 6
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/7270
 #EXTINF:-1 tvg-name="Sky Sports Cricket" group-title="Sport / Motorsport & Extra",Sky Sports Cricket
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237526
 #EXTINF:-1 tvg-name="Sky Sports F1" group-title="Sport / Motorsport & Extra",Sky Sports F1
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237531
 #EXTINF:-1 tvg-name="Sky Sports Golf" group-title="Sport / Motorsport & Extra",Sky Sports Golf
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237527
 #EXTINF:-1 tvg-name="Sky Sports Racing" group-title="Sport / Motorsport & Extra",Sky Sports Racing
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237525
-#EXTINF:-1 tvg-name="Sky Sports Tennis" group-title="Sport / Motorsport & Extra",Sky Sports Tennis
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237530
+#EXTINF:-1 tvg-name="Sky Sport NBA (IT)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Sky%20it.png" group-title="Sport / Motorsport & Extra",Sky Sport NBA (IT)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172196
 #EXTINF:-1 tvg-name="Sportdigital (DE)" tvg-logo="http://kinglogo.newtvhd.com/logoo/DELOGO/DU+SPORT.png" group-title="Sport / Motorsport & Extra",Sportdigital (DE)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/180209
+#EXTINF:-1 tvg-name="Tennis Channel 2 (US)" group-title="Sport / Tennis & Snooker",Tennis Channel 2 (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250348.ts
+#EXTINF:-1 tvg-name="Eurosport 1 (FR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/CANAL+/EuroSport%20%d0%a0%d0%be%d1%81%d1%81%d0%b8%d1%8f.png" group-title="Sport / Tennis & Snooker",Eurosport 1 (FR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47987
+#EXTINF:-1 tvg-name="Eurosport 2 (NL)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/NL%20FHD.png" group-title="Sport / Tennis & Snooker",Eurosport 2 (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/47889.ts
+#EXTINF:-1 tvg-name="Sky Sports Tennis" group-title="Sport / Tennis & Snooker",Sky Sports Tennis
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/237530
+#EXTINF:-1 tvg-name="Ziggo Sport Tennis (NL)" group-title="Sport / Tennis & Snooker",Ziggo Sport Tennis (NL)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/172704.ts
+#EXTINF:-1 tvg-name="CBS Sports Network (US)" group-title="Sport / North America",CBS Sports Network (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250294.ts
+#EXTINF:-1 tvg-name="ESPN+ 7 (US)" group-title="Sport / North America",ESPN+ 7 (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250281.ts
+#EXTINF:-1 tvg-name="Fox Sports 2 (US)" group-title="Sport / North America",Fox Sports 2 (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250302
+#EXTINF:-1 tvg-name="Golf Channel (US)" group-title="Sport / North America",Golf Channel (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250292.ts
+#EXTINF:-1 tvg-name="NBA TV (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",NBA TV (CA)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175780.ts
+#EXTINF:-1 tvg-name="NFL RedZone (US)" group-title="Sport / North America",NFL RedZone (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250285.ts
+#EXTINF:-1 tvg-name="TSN 2 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 2 (CA)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175763.ts
+#EXTINF:-1 tvg-name="TSN 5 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 5 (CA)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175766.ts
+#EXTINF:-1 tvg-name="Willow (US)" group-title="Sport / North America",Willow (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250306.ts
+#EXTINF:-1 tvg-name="Willow 2 (US)" group-title="Sport / North America",Willow 2 (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250307.ts
+#EXTINF:-1 tvg-name="Willow Sports (US)" group-title="Sport / North America",Willow Sports (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250352.ts
+#EXTINF:-1 tvg-name="ESPNews (US)" group-title="Sport / North America",ESPNews (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250275.ts
+#EXTINF:-1 tvg-name="ESPNU (US)" group-title="Sport / North America",ESPNU (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250276
+#EXTINF:-1 tvg-name="MLB Network (US)" group-title="Sport / North America",MLB Network (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250287.ts
+#EXTINF:-1 tvg-name="NHL Network (US)" group-title="Sport / North America",NHL Network (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250289.ts
+#EXTINF:-1 tvg-name="SEC Network (US)" group-title="Sport / North America",SEC Network (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250300.ts
 #EXTINF:-1 tvg-name="beIN Sports XTRA (US)" group-title="Sport / US & Asia",beIN Sports XTRA (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250351
 #EXTINF:-1 tvg-name="Fox Sports 1 (US)" group-title="Sport / US & Asia",Fox Sports 1 (US)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250293
-#EXTINF:-1 tvg-name="ESPNU (US)" group-title="Sport / North America",ESPNU (US)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250276
-#EXTINF:-1 tvg-name="Fox Sports 2 (US)" group-title="Sport / North America",Fox Sports 2 (US)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/250302
-#EXTINF:-1 tvg-name="NBA TV (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",NBA TV (CA)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175780
-#EXTINF:-1 tvg-name="TSN 2 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 2 (CA)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175763
-#EXTINF:-1 tvg-name="TSN 5 (CA)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/canada.png" group-title="Sport / North America",TSN 5 (CA)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/175766
-#EXTINF:-1 tvg-name="ESPN (AR)" group-title="Sport / Americas",ESPN (AR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165356
-#EXTINF:-1 tvg-name="ESPN (BR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Brazil.png" group-title="Sport / Americas",ESPN (BR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/169410
 #EXTINF:-1 tvg-name="ESPN 2 (MX)" group-title="Sport / Americas",ESPN 2 (MX)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165408
-#EXTINF:-1 tvg-name="Fox Sports 1 (MX)" group-title="Sport / Americas",Fox Sports 1 (MX)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165453
 #EXTINF:-1 tvg-name="Fox Sports 2 (MX)" group-title="Sport / Americas",Fox Sports 2 (MX)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165454
 #EXTINF:-1 tvg-name="SporTV (BR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Brazil.png" group-title="Sport / Americas",SporTV (BR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/169469
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/169469.ts
 #EXTINF:-1 tvg-name="TNT Sports (AR)" group-title="Sport / Americas",TNT Sports (AR)
-http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165367
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165367.ts
+#EXTINF:-1 tvg-name="ESPN (BR)" tvg-logo="http://kinglogo.newtvhd.com/logoo/bouquet/Brazil.png" group-title="Sport / Americas",ESPN (BR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/169410.ts
+#EXTINF:-1 tvg-name="Fox Sports 1 (MX)" group-title="Sport / Americas",Fox Sports 1 (MX)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165453.ts
 #EXTINF:-1 tvg-name="NITV (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Sport / Australia",NITV (AU)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165284
 #EXTINF:-1 tvg-name="SBS (AU)" tvg-logo="http://kinglogo.newtvhd.com/logoo/11bouquet/AUSTRALIA.png" group-title="Sport / Australia",SBS (AU)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/165280
+#EXTINF:-1 tvg-name="beIN SPORT XTRA 3 (AR)" group-title="Sport / Xtra",beIN SPORT XTRA 3 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227443.ts
+#EXTINF:-1 tvg-id="beinsportsxtra1.qa" tvg-name="beIN SPORTS XTRA 1 (AR)" group-title="Sport / Xtra",beIN SPORTS XTRA 1 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/4033.ts
+#EXTINF:-1 tvg-id="beinsportsxtra2.qa" tvg-name="beIN-SPORTS XTRA 2 (AR)" group-title="Sport / Xtra",beIN-SPORTS XTRA 2 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/71696.ts
+#EXTINF:-1 tvg-name="beIN SPORT XTRA 4 (AR)" group-title="Sport / Xtra",beIN SPORT XTRA 4 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227444.ts
+#EXTINF:-1 tvg-name="beIN SPORT XTRA 6 (AR)" group-title="Sport / Xtra",beIN SPORT XTRA 6 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227446.ts
+#EXTINF:-1 tvg-name="beIN SPORT XTRA 7 (AR)" group-title="Sport / Xtra",beIN SPORT XTRA 7 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227447.ts
+#EXTINF:-1 tvg-name="beIN SPORT XTRA 8 (AR)" group-title="Sport / Xtra",beIN SPORT XTRA 8 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227448.ts
+#EXTINF:-1 tvg-name="beIN SPORT XTRA 9 (AR)" group-title="Sport / Xtra",beIN SPORT XTRA 9 (AR)
+#KODIPROP:inputstream=inputstream.ffmpegdirect
+#KODIPROP:inputstream.ffmpegdirect.is_realtime_stream=true
+http://vivapro.ddno.us:8080/live/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/227449.ts
 #EXTINF:-1 tvg-name="Canal J (FR)" tvg-logo="http://www8.0zz0.com/2017/07/26/05/409112610.jpg" group-title="Kids & Family",Canal J (FR)
 http://vivapro.ddno.us:8080/1c:86:9a:5f:01:e7/Hp8cTF0QZiCn6M9/5913
 #EXTINF:-1 tvg-name="Cartoon Network (FR)" tvg-logo="http://t1.gstatic.com/images?q=tbn:ANd9GcRUyZ-CI2-ZYgF3L6OtyThj7nAxC8FgAHk9DVV97NzPXm5IrP9BThArY7-E" group-title="Kids & Family",Cartoon Network (FR)

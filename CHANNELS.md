@@ -1,35 +1,50 @@
-# Channel map — 2026-12-03 rebuild
+# Channel map — 2026-12-05 rebuild
 
-287 channels. The football, sport and documentary groups are now built from a
-premium Xtream panel (Sky/TNT/beIN/Sky Calcio/Bundesliga/Sport TV/DAZN…) and
-every one of them was pulled from the Mi Box itself before being written in.
+339 channels. Football and sport are built from the premium Xtream panel
+(Sky/TNT/beIN/Sky Calcio/Bundesliga/Sport TV/DAZN…) and every one of them was
+pulled from the Mi Box itself before being written in.
 
-Two further audits widened the list. The first added 31 channels from the
-previously uncovered US, Canada, Italy, Spain, Arabic/French news and kids
-catalogues. The second hunted working alternates for valuable dead feeds and
-opened LatAm, Africa and Australia. Every channel is accepted only after three
-separate probe passes **and** a pull from the box; the riskiest ones (external
-DNS, H.265, MPEG-2) are then opened in the app and confirmed decoding. See
-`tools/stability.py`, `tools/hunt.py`.
+This rebuild replaced the 2026-12-03 list wholesale: the panel rotates stream
+IDs, so the previous list had rotted into `placeholder.ts` 302s that look live
+and play nothing. Ids were re-resolved from channel names, dead families are
+listed below instead of being re-tested, and the re-ID sweep also opened
+tennis/snooker, which now has its own group. Acceptance is three separated
+probe passes plus an on-box pull (`tools/stability.py`, `tools/verify_on_box.py`).
+Nothing is written to `final5.m3u` without review (`tools/sport_rebuild.py --write`).
 
 ## Groups
 
-| group | n | what is in it |
+| group | n | first entries |
 |---|---|---|
-| Football / UK — Sky & TNT | 15 | Sky Sports Main Event (HD feed, the 4K one is 28 Mbps and buys nothing), Football, Premier League, Action, Mix, Plus, News; TNT Sports 1-4 |
-| Football / UK — Club & Free | 3 | LFC TV, Premier Sports 1, Racing UK |
-| Football / beIN Sports | 20 | beIN 1-9 (Arabic), beIN 1-2 English, beIN FR 1-3, beIN TR 1-5 |
-| Football / Europe | 43 | Sport TV 1-5 + DAZN (PT), ESPN 1-4 + Ziggo (NL), Fox Sports 501-507 (AU), Sky Sport Bundesliga 1-4 + Sky Sport 1/2/Premier League/Top Event (DE), Movistar LaLiga + GOL TV (ES), RMC Sport 1-2 + Canal+ Sport (FR), Sky Sport Uno (IT), Tivibu Spor + S Sport (TR) |
-| Football / Italy & Spain | 4 | Sky Sport Arena (IT), #VAMOS + Movistar Deportes (ES), DAZN Sports 1 (ES) |
-| Sport / Motorsport & Extra | 12 | Sky Sports F1/Cricket/Golf/Tennis/Racing, Sky Sport MotoGP/NBA/Tennis (IT), Eurosport (NL), Sportdigital (DE) |
-| Sport / US & Asia | 2 | Fox Sports 1 (US), beIN XTRA |
-| Sport / North America | 5 | ESPN U, Fox Sports 2 (US); TSN 2, TSN 5, NBA TV (CA) |
-| Sport / Australia | 2 | SBS, NITV (ABC/Channel 9/10/Sky News/Fuel/Outdoor/Pac-12 are dead) |
-| Kids & Family | 9 | Cartoon Network, Boomerang, Disney/Disney Junior, Nickelodeon, Nick Jr, Teletoon+, Canal J, Gulli, Piwi (FR) |
-| News / World | 16 | Al Jazeera Arabic/Mubasher/English, Al Arabiya, Al Hadath, Al Mayadeen, BBC Arabic, DW Arabic, France 24 + Arabic, BFM, CNews, LCI, i24, TV5Monde, Euronews, C5N, TN |
-| Sport / Americas | 7 | ESPN + ESPN 2 + ESPN+ (AR), ESPN + SporTV (BR), ESPN 2 + Fox Sports 1/2 (MX), TNT Sports (AR) |
-| Documentaries | 55 | Discovery Channel/Science/Turbo/History (UK), Nat Geo + Wild, Animal Planet, Crime & Investigation, History Hit, DMAX, Quest Red, plus Planète/Histoire/Nat Geo (FR), History/Love Nature/Animal Planet (NL) |
-| Documentaries (US) | 18 | Discovery, History, Nat Geo + Wild, Science, ID, TLC, Military Heroes, MagellanTV, Destination America, Curiosity |
+
+| Football / Matchday & PPV | 5 | beIN Sports 7, beIN Sports 8, beIN Sports 9, Premier Sports 1 … |
+| Football / UK — Sky & TNT | 10 | Sky Sports Action, Sky Sports Football, Sky Sports Main Event, Sky Sports Mix … |
+| Football / UK — Club & Free | 2 | Racing UK, LFC TV |
+| Football / beIN Sports | 8 | beIN Sports 1, beIN Sports 1 English, beIN Sports 2, beIN Sports 2 English … |
+| Sport / Tennis & Snooker | 5 | Tennis Channel 2 (US), Eurosport 1 (FR), Eurosport 2 (NL), Sky Sports Tennis … |
+| Football / Bundesliga & DE | 16 | SKY SPORT 10 (DE), SKY SPORT 2 (DE), SKY SPORT 5 (DE), SKY SPORT 6 (DE) … |
+| Football / Italy | 1 | Sky Sport Arena (IT) |
+| Football / Spain | 21 | M.LIGA CAMPEONES (ES), M.LIGA CAMPEONES 2 (ES), M.LIGA CAMPEONES 6 (ES), M.LIGA CAMPEONES7 (ES) … |
+| Football / Europe | 34 | beIN Sports 1 (TR), beIN Sports 2 (FR), Canal+ Sport (FR), DAZN 1 (PT) … |
+| Football / Netherlands | 7 | Ziggo Sport 2 (NL), ESPN SPORTS 1 (NL), ESPN SPORTS 2 (NL), ESPN SPORTS 3 (NL) … |
+| Football / Portugal | 4 | DAZN 4 (PT), SPORT TV 1 (PT), SPORT TV NBA (PT), SPORT TV+ (PT) |
+| Sport / Motorsport & Extra | 6 | Sky Sports Cricket, Sky Sports F1, Sky Sports Golf, Sky Sports Racing … |
+| Sport / North America | 16 | CBS Sports Network (US), ESPN+ 7 (US), Fox Sports 2 (US), Golf Channel (US) … |
+| Sport / US & Asia | 2 | beIN Sports XTRA (US), Fox Sports 1 (US) |
+| Sport / Americas | 6 | ESPN 2 (MX), Fox Sports 2 (MX), SporTV (BR), TNT Sports (AR) … |
+| Sport / Australia | 2 | NITV (AU), SBS (AU) |
+| Sport / Xtra | 8 | beIN SPORT XTRA 3 (AR), beIN SPORTS XTRA 1 (AR), beIN-SPORTS XTRA 2 (AR), beIN SPORT XTRA 4 (AR) … |
+| Kids & Family | 9 | Canal J (FR), Cartoon Network (FR), Disney Channel (FR), Disney Junior (FR) … |
+| News / World | 16 | Al Arabiya (AR), Al Hadath (AR), Al Jazeera Arabic (AR), Al Jazeera English … |
+| Documentaries | 24 | Al Jazeera Documentary (AR), Animal (NL), Animal Planet (UK), Crime & Investigation (UK) … |
+| Documentaries (US) | 18 | Animal Planet (US), BBC America (US), Curiosity Now (US), Destination America (US) … |
+| Premium Movies | 15 | Cinemax 2 HD (CZ), Cinemax Asia, Cinemax Classics HD, Cinemax HD (CZ) … |
+| Movies & General | 25 | AMC Europe, AMC HD, Bravo Vault, CBS 3 Omaha NE (KMTV) … |
+| World News HD | 11 | Arirang World, BBC News, CNN International, Euronews English … |
+| Thai Premium | 13 | Amarin TV, Channel 5 HD, Channel 7 HD, GMM 25 … |
+| Thai Free TV | 47 | 13 Siam Thai, 3HD, Baan Baan TV 73, Boom … |
+| UK Live TV | 3 | BBC News HD, BBC News North America HD, ITV HD |
+| News & Sport | 5 | Fox Business Network, Fox News Channel, Fox News Radio HD, Fox Sports 1 HD … |
 
 The Thai, movie, news and free-TV groups are carried over from the previous list,
 with only the entries that still answer dropped.

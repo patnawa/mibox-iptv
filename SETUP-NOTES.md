@@ -510,3 +510,16 @@ What the probe data says about the new areas:
   CA NFL Network fail. CA TSN 1/3 also fail.
 * Australia: SBS and NITV work; ABC, Channel 9/10, Sky News Extra, Fuel, Outdoor,
   Pac-12, ACC, Channel 7 (already carried) fail.
+
+## TiViMate (Mi Box)
+
+TiViMate 5.3.3 cannot import this playlist over m3u — every file, including
+small attribute-free ones, CRLF ones and public iptv-org lists, imports as
+"Channels: 1". The files are fine; the box pulls all of them. Use the panel as
+an **Xtream Codes** source instead (Settings > Playlists > Add playlist >
+Xtream Codes, server `http://vivapro.ddno.us:8080`, same user/pass), which
+registers the full 7,297-channel catalogue in one go. The curated m3u stays the
+source for Televizo and Kodi.
+
+`tools/verify_on_box.py` now resolves the panel host at runtime — the hard-coded
+IP was an edge node, not the host, and returned NODEDIRECT for every row.

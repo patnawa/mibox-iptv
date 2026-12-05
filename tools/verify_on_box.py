@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Generate + run a verification script on the Mi Box: for each playlist entry,
 follow the panel redirect on the box itself and measure 8 s of real throughput."""
-import json, re, subprocess, sys
+import json, re, socket, subprocess, sys
 
 ROOT = "/home/alpha/Desktop/iptv"
 ADB = ["adb", "-s", "10.8.0.156:5555"]
 PLAYLIST = sys.argv[1] if len(sys.argv) > 1 else f"{ROOT}/final5.m3u"
-PANEL_IP = sys.argv[2] if len(sys.argv) > 2 else "192.142.31.13"
+# the panel host IP is DHCP-assigned and rotates: resolve it here, never hard-code
+PANEL_IP = sys.argv[2] if len(sys.argv) > 2 else socket.gethostbyname("vivapro.ddno.us")
 SECS = sys.argv[3] if len(sys.argv) > 3 else "8"
 
 entries = []
